@@ -139,8 +139,9 @@ bool Hook_KillPlayer()</h1>
 <h1 class="doxsection"><a class="anchor" id="autotoc_md12"></a>
 bool Hook_ExecuteConsoleCommand(<a class="el" href="classstring.html" title="string">string</a> cmd)</h1>
 <p>Called when a console command is being executed by the player. Used to implement custom console commands or modify the behavior of existing ones.</p>
+<dl class="section note"><dt>Note</dt><dd><span class="tt">cmd</span> is the raw input string. The callee is responsible for splitting the arguments and handling the casing.</dd></dl>
 <h1 class="doxsection"><a class="anchor" id="autotoc_md13"></a>
-bool Hook_LoadEntities()</h1>
+void Hook_LoadEntities()</h1>
 <p>Called when the game transitions from the main menu to loading a save. Can be both an existing or new save. Can be used to load static resources like textures, entities and brushes that are needed in-game.</p>
 <h1 class="doxsection"><a class="anchor" id="autotoc_md14"></a>
 void Hook_NullGame()</h1>
@@ -177,7 +178,7 @@ bool Hook_MapPreventRoomOverlaps()</h1>
 bool Hook_MapCreateDoors()</h1>
 <p>Called before doors between rooms are instantiated.</p>
 <h1 class="doxsection"><a class="anchor" id="autotoc_md24"></a>
-bool Hook_MapConnectAdjacentRooms()</h1>
+bool Hook_MapConnectAdjacentRooms(<a class="el" href="classCB_1_1Room.html" title="CB.Room">CB.Room</a>)</h1>
 <p>Called before adjacent rooms are connected to each other and the doors that connect them via Room::Adjacent and Room::AdjacentDoor.</p>
 <h1 class="doxsection"><a class="anchor" id="autotoc_md25"></a>
 bool Hook_InitializeEvents()</h1>
@@ -200,7 +201,7 @@ bool Hook_FillRoom(<a class="el" href="classCB_1_1Room.html" title="CB.Room">CB.
 <div class="line">    </div>
 <div class="line">    <span class="keywordflow">return</span> <span class="keyword">false</span>;</div>
 <div class="line">}</div>
-<div class="ttc" id="anamespaceCB_1_1Room_html"><div class="ttname"><a href="namespaceCB_1_1Room.html">CB.Room</a></div><div class="ttdef"><b>Definition</b> as.predefined:450</div></div>
+<div class="ttc" id="anamespaceCB_1_1Room_html"><div class="ttname"><a href="namespaceCB_1_1Room.html">CB.Room</a></div><div class="ttdef"><b>Definition</b> as.predefined:454</div></div>
 </div><!-- fragment --><h1 class="doxsection"><a class="anchor" id="autotoc_md28"></a>
 void Hook_PostFillRoom(<a class="el" href="classCB_1_1Room.html" title="CB.Room">CB.Room</a>)</h1>
 <p>Called when a room is created, after it has been filled with doors, items and other entities. Used to manipulate the entities the room has been filled with.</p>

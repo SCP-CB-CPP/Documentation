@@ -38,7 +38,7 @@ var NAVTREE =
       [ "bool Hook_MouseLook(bool handleInput)", "md_Articles_2Hooks.html#autotoc_md10", null ],
       [ "bool Hook_KillPlayer()", "md_Articles_2Hooks.html#autotoc_md11", null ],
       [ "bool Hook_ExecuteConsoleCommand(<a class=\"el\" href=\"classstring.html\" title=\"string\">string</a> cmd)", "md_Articles_2Hooks.html#autotoc_md12", null ],
-      [ "bool Hook_LoadEntities()", "md_Articles_2Hooks.html#autotoc_md13", null ],
+      [ "void Hook_LoadEntities()", "md_Articles_2Hooks.html#autotoc_md13", null ],
       [ "void Hook_NullGame()", "md_Articles_2Hooks.html#autotoc_md14", null ],
       [ "bool Hook_DrawLoading(int percentage, bool isShortLoading)", "md_Articles_2Hooks.html#autotoc_md15", null ],
       [ "bool Hook_UpdateMusic()", "md_Articles_2Hooks.html#autotoc_md16", null ],
@@ -49,7 +49,7 @@ var NAVTREE =
       [ "bool Hook_MapCreateRooms(int loadingStart, float loadingCount)", "md_Articles_2Hooks.html#autotoc_md21", null ],
       [ "bool Hook_MapPreventRoomOverlaps()", "md_Articles_2Hooks.html#autotoc_md22", null ],
       [ "bool Hook_MapCreateDoors()", "md_Articles_2Hooks.html#autotoc_md23", null ],
-      [ "bool Hook_MapConnectAdjacentRooms()", "md_Articles_2Hooks.html#autotoc_md24", null ],
+      [ "bool Hook_MapConnectAdjacentRooms(<a class=\"el\" href=\"classCB_1_1Room.html\" title=\"CB::Room\">CB::Room</a>)", "md_Articles_2Hooks.html#autotoc_md24", null ],
       [ "bool Hook_InitializeEvents()", "md_Articles_2Hooks.html#autotoc_md25", null ],
       [ "bool Hook_UpdateEvent(<a class=\"el\" href=\"classCB_1_1Event.html\" title=\"CB::Event\">CB::Event</a>)", "md_Articles_2Hooks.html#autotoc_md26", null ],
       [ "bool Hook_FillRoom(<a class=\"el\" href=\"classCB_1_1Room.html\" title=\"CB::Room\">CB::Room</a>)", "md_Articles_2Hooks.html#autotoc_md27", null ],
@@ -109,7 +109,7 @@ var NAVTREE =
 var NAVTREEINDEX =
 [
 "annotated.html",
-"namespaceCB_1_1LoadingScreen.html"
+"namespaceCB_1_1Inventory.html"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronization';

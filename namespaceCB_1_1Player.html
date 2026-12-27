@@ -96,8 +96,10 @@ $(function(){initNavTree('namespaceCB_1_1Player.html','',''); });
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:a29b68380f10fd9b839d12ae0587b2409" id="r_a29b68380f10fd9b839d12ae0587b2409"><td class="memItemLeft"><a id="a29b68380f10fd9b839d12ae0587b2409" name="a29b68380f10fd9b839d12ae0587b2409"></a>
-void&#160;</td><td class="memItemRight"><b>SliceOffHands</b> ()</td></tr>
+<tr class="memitem:a3048a8008784bc847634566f2fce3fd0" id="r_a3048a8008784bc847634566f2fce3fd0"><td class="memItemLeft"><a id="a3048a8008784bc847634566f2fce3fd0" name="a3048a8008784bc847634566f2fce3fd0"></a>
+bool&#160;</td><td class="memItemRight"><b>HasItem</b> (<a class="el" href="classstring.html">string</a> name)</td></tr>
+<tr class="memitem:ad921a36e6e3d2e672e6dfcc8c1d445e9" id="r_ad921a36e6e3d2e672e6dfcc8c1d445e9"><td class="memItemLeft"><a id="ad921a36e6e3d2e672e6dfcc8c1d445e9" name="ad921a36e6e3d2e672e6dfcc8c1d445e9"></a>
+bool&#160;</td><td class="memItemRight"><b>HasItemFromGroup</b> (<a class="el" href="classstring.html">string</a> group)</td></tr>
 <tr class="memitem:a2104c8c30f0dd0c6126bc5a2800d91da" id="r_a2104c8c30f0dd0c6126bc5a2800d91da"><td class="memItemLeft"><a id="a2104c8c30f0dd0c6126bc5a2800d91da" name="a2104c8c30f0dd0c6126bc5a2800d91da"></a>
 void&#160;</td><td class="memItemRight"><b>MoveToPocketDimension</b> ()</td></tr>
 <tr class="memitem:a680f5063814b011dcce19e1577470bf0" id="r_a680f5063814b011dcce19e1577470bf0"><td class="memItemLeft"><a id="a680f5063814b011dcce19e1577470bf0" name="a680f5063814b011dcce19e1577470bf0"></a>
@@ -113,6 +115,8 @@ Variables</h2></td></tr>
 <a class="el" href="classB3D_1_1Pivot.html">B3D::Pivot</a>&#160;</td><td class="memItemRight"><b>Head</b></td></tr>
 <tr class="memitem:ad71e6f51dab95d4a4e44f99aa7728dee" id="r_ad71e6f51dab95d4a4e44f99aa7728dee"><td class="memItemLeft"><a id="ad71e6f51dab95d4a4e44f99aa7728dee" name="ad71e6f51dab95d4a4e44f99aa7728dee"></a>
 float&#160;</td><td class="memItemRight"><b>KillTimer</b></td></tr>
+<tr class="memitem:a0b26ff0d85816ac72407bf2b27f422dc" id="r_a0b26ff0d85816ac72407bf2b27f422dc"><td class="memItemLeft"><a id="a0b26ff0d85816ac72407bf2b27f422dc" name="a0b26ff0d85816ac72407bf2b27f422dc"></a>
+float&#160;</td><td class="memItemRight"><b>PrevKillTimer</b></td></tr>
 <tr class="memitem:a02f1954a9eb9adc5bf506f7a9f83eef4" id="r_a02f1954a9eb9adc5bf506f7a9f83eef4"><td class="memItemLeft"><a id="a02f1954a9eb9adc5bf506f7a9f83eef4" name="a02f1954a9eb9adc5bf506f7a9f83eef4"></a>
 int&#160;</td><td class="memItemRight"><b>KillAnimation</b></td></tr>
 <tr class="memitem:acb32fbda9c90305af3e93c01a8bd641d" id="r_acb32fbda9c90305af3e93c01a8bd641d"><td class="memItemLeft"><a id="acb32fbda9c90305af3e93c01a8bd641d" name="acb32fbda9c90305af3e93c01a8bd641d"></a>
@@ -173,8 +177,6 @@ int&#160;</td><td class="memItemRight"><b>WearingHazmat</b></td></tr>
 int&#160;</td><td class="memItemRight"><b>WearingVest</b></td></tr>
 <tr class="memitem:a534024a2c14fd2c0991da604ef8e371c" id="r_a534024a2c14fd2c0991da604ef8e371c"><td class="memItemLeft"><a id="a534024a2c14fd2c0991da604ef8e371c" name="a534024a2c14fd2c0991da604ef8e371c"></a>
 int&#160;</td><td class="memItemRight"><b>Wearing714</b></td></tr>
-<tr class="memitem:ad9ee6db32489801ec1fa3f32519ac1d4" id="r_ad9ee6db32489801ec1fa3f32519ac1d4"><td class="memItemLeft"><a id="ad9ee6db32489801ec1fa3f32519ac1d4" name="ad9ee6db32489801ec1fa3f32519ac1d4"></a>
-int&#160;</td><td class="memItemRight"><b>WearingPumpkin</b></td></tr>
 <tr class="memitem:ae4be7d66bbce17b27321eb2efe0a9045" id="r_ae4be7d66bbce17b27321eb2efe0a9045"><td class="memItemLeft"><a id="ae4be7d66bbce17b27321eb2efe0a9045" name="ae4be7d66bbce17b27321eb2efe0a9045"></a>
 int&#160;</td><td class="memItemRight"><b>WearingNightVision</b></td></tr>
 <tr class="memitem:ae95c1ff069a47cc22de1428f9551e9ff" id="r_ae95c1ff069a47cc22de1428f9551e9ff"><td class="memItemLeft"><a id="ae95c1ff069a47cc22de1428f9551e9ff" name="ae95c1ff069a47cc22de1428f9551e9ff"></a>
@@ -183,8 +185,6 @@ float&#160;</td><td class="memItemRight"><b>NVTimer</b></td></tr>
 bool&#160;</td><td class="memItemRight"><b>SuperMan</b></td></tr>
 <tr class="memitem:a42ee80999b67acf22715aa2125325540" id="r_a42ee80999b67acf22715aa2125325540"><td class="memItemLeft"><a id="a42ee80999b67acf22715aa2125325540" name="a42ee80999b67acf22715aa2125325540"></a>
 float&#160;</td><td class="memItemRight"><b>SuperManTimer</b></td></tr>
-<tr class="memitem:abfe807f6186ee5dd6aa46ced77a7239f" id="r_abfe807f6186ee5dd6aa46ced77a7239f"><td class="memItemLeft"><a id="abfe807f6186ee5dd6aa46ced77a7239f" name="abfe807f6186ee5dd6aa46ced77a7239f"></a>
-bool&#160;</td><td class="memItemRight"><b>LostHands</b></td></tr>
 <tr class="memitem:af33496bc15124e0646807864f8027f42" id="r_af33496bc15124e0646807864f8027f42"><td class="memItemLeft"><a id="af33496bc15124e0646807864f8027f42" name="af33496bc15124e0646807864f8027f42"></a>
 float&#160;</td><td class="memItemRight"><b>Injuries</b></td></tr>
 <tr class="memdesc:af33496bc15124e0646807864f8027f42"><td class="mdescLeft">&#160;</td><td class="mdescRight">How injured the player character currently is, values above 1 incur bloodloss over time. <br /></td></tr>
@@ -233,6 +233,8 @@ float&#160;</td><td class="memItemRight"><b>NoClipSpeed</b></td></tr>
 float&#160;</td><td class="memItemRight"><b>CoffinDistance</b></td></tr>
 <tr class="memitem:a40f60c2ffe4430950d2ff30f4e26d73b" id="r_a40f60c2ffe4430950d2ff30f4e26d73b"><td class="memItemLeft"><a id="a40f60c2ffe4430950d2ff30f4e26d73b" name="a40f60c2ffe4430950d2ff30f4e26d73b"></a>
 float&#160;</td><td class="memItemRight"><b>PlayerSoundVolume</b></td></tr>
+<tr class="memitem:aa9e2f5d319711908ee3f537c67dfdf85" id="r_aa9e2f5d319711908ee3f537c67dfdf85"><td class="memItemLeft"><a id="aa9e2f5d319711908ee3f537c67dfdf85" name="aa9e2f5d319711908ee3f537c67dfdf85"></a>
+<a class="el" href="classCB_1_1Inventory.html">CB::Inventory</a>&#160;</td><td class="memItemRight"><b>Inventory</b></td></tr>
 <tr class="memitem:a250e51b96531e807feea6d0188add526" id="r_a250e51b96531e807feea6d0188add526"><td class="memItemLeft"><a id="a250e51b96531e807feea6d0188add526" name="a250e51b96531e807feea6d0188add526"></a>
 int&#160;</td><td class="memItemRight"><b>ItemAmount</b></td></tr>
 <tr class="memitem:a70770fd6efaa6373d38b004a7472d5ff" id="r_a70770fd6efaa6373d38b004a7472d5ff"><td class="memItemLeft"><a id="a70770fd6efaa6373d38b004a7472d5ff" name="a70770fd6efaa6373d38b004a7472d5ff"></a>
@@ -243,6 +245,8 @@ int&#160;</td><td class="memItemRight"><b>ItemAmount</b></td></tr>
 bool&#160;</td><td class="memItemRight"><b>InventoryOpen</b></td></tr>
 <tr class="memitem:a3ad1734252d219a21640f7756a688cf0" id="r_a3ad1734252d219a21640f7756a688cf0"><td class="memItemLeft"><a id="a3ad1734252d219a21640f7756a688cf0" name="a3ad1734252d219a21640f7756a688cf0"></a>
 <a class="el" href="classCB_1_1Item.html">CB::Item</a>&#160;</td><td class="memItemRight"><b>OpenInventoryItem</b></td></tr>
+<tr class="memitem:a2e63d3393248d2367f1293b948e78b46" id="r_a2e63d3393248d2367f1293b948e78b46"><td class="memItemLeft"><a id="a2e63d3393248d2367f1293b948e78b46" name="a2e63d3393248d2367f1293b948e78b46"></a>
+int&#160;</td><td class="memItemRight"><b>OccupiedBodySlots</b></td></tr>
 <tr class="memitem:abed3467049c058e7618e0671fc5824b0" id="r_abed3467049c058e7618e0671fc5824b0"><td class="memItemLeft"><a id="abed3467049c058e7618e0671fc5824b0" name="abed3467049c058e7618e0671fc5824b0"></a>
 float&#160;</td><td class="memItemRight"><b>MessageTimer</b></td></tr>
 <tr class="memitem:a19578723e7ceddbd744e65714f1c2c29" id="r_a19578723e7ceddbd744e65714f1c2c29"><td class="memItemLeft"><a id="a19578723e7ceddbd744e65714f1c2c29" name="a19578723e7ceddbd744e65714f1c2c29"></a>

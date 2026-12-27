@@ -56,6 +56,7 @@ var annotated_dup =
       [ "MaintenanceTunnel", "classCB_1_1MaintenanceTunnel.html", null ],
       [ "Decal", "classCB_1_1Decal.html", null ],
       [ "Skybox", "classCB_1_1Skybox.html", null ],
+      [ "BodyRegion", "classCB_1_1BodyRegion.html", null ],
       [ "ItemTemplate", "classCB_1_1ItemTemplate.html", null ],
       [ "Item", "classCB_1_1Item.html", "classCB_1_1Item" ],
       [ "Inventory", "classCB_1_1Inventory.html", null ],

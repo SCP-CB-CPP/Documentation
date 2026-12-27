@@ -149,6 +149,7 @@ Classes</h2></td></tr>
 <tr class="memitem:CB_2EMaintenanceTunnel" id="r_CB_2EMaintenanceTunnel"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classCB_1_1MaintenanceTunnel.html">CB.MaintenanceTunnel</a></td></tr>
 <tr class="memitem:CB_2EDecal" id="r_CB_2EDecal"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classCB_1_1Decal.html">CB.Decal</a></td></tr>
 <tr class="memitem:CB_2ESkybox" id="r_CB_2ESkybox"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classCB_1_1Skybox.html">CB.Skybox</a></td></tr>
+<tr class="memitem:CB_2EBodyRegion" id="r_CB_2EBodyRegion"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classCB_1_1BodyRegion.html">CB.BodyRegion</a></td></tr>
 <tr class="memitem:CB_2EItemTemplate" id="r_CB_2EItemTemplate"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classCB_1_1ItemTemplate.html">CB.ItemTemplate</a></td></tr>
 <tr class="memitem:CB_2EItem" id="r_CB_2EItem"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classCB_1_1Item.html">CB.Item</a></td></tr>
 <tr class="memitem:CB_2EInventory" id="r_CB_2EInventory"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classCB_1_1Inventory.html">CB.Inventory</a></td></tr>
@@ -198,7 +199,6 @@ Enumerations</h2></td></tr>
 , <b>Credits</b>
 , <br />
 &#160;&#160;<b>AfterCredits</b>
-, <b>HalloweenFields</b>
 , <b>Invalid</b>
 <br />
  }</td></tr>
@@ -750,8 +750,12 @@ bool&#160;</td><td class="memItemRight"><b>CB.Menu.DrawTick</b> (int x, int y, b
 void&#160;</td><td class="memItemRight"><b>CB.Menu.DrawBar</b> (<a class="el" href="classB3D_1_1Image.html">B3D::Image</a>@ img, int x, int y, int width, float filled, bool centerX=false)</td></tr>
 <tr class="memitem:a86ba58c7664b4633c4fb3b12652a0f17" id="r_a86ba58c7664b4633c4fb3b12652a0f17"><td class="memItemLeft"><a id="a86ba58c7664b4633c4fb3b12652a0f17" name="a86ba58c7664b4633c4fb3b12652a0f17"></a>
 void&#160;</td><td class="memItemRight"><b>CB.Menu.RowText</b> (<a class="el" href="classstring.html">string</a> text, int x, int y, int width, int height, int align=0, float leading=1)</td></tr>
+<tr class="memitem:af69a301ad52269cd0e903fe79680cc50" id="r_af69a301ad52269cd0e903fe79680cc50"><td class="memItemLeft"><a id="af69a301ad52269cd0e903fe79680cc50" name="af69a301ad52269cd0e903fe79680cc50"></a>
+void&#160;</td><td class="memItemRight"><b>CB.Menu.DrawFramedRowText</b> (<a class="el" href="classstring.html">string</a> text, int x, int y, int width)</td></tr>
 <tr class="memitem:a06fae7feab79136b948f372ab5324ece" id="r_a06fae7feab79136b948f372ab5324ece"><td class="memItemLeft"><a id="a06fae7feab79136b948f372ab5324ece" name="a06fae7feab79136b948f372ab5324ece"></a>
 bool&#160;</td><td class="memItemRight"><b>CB.Menu.IsAnyOpen</b> ()</td></tr>
+<tr class="memitem:abb894de7f3b38af84acf459959adc1ae" id="r_abb894de7f3b38af84acf459959adc1ae"><td class="memItemLeft"><a id="abb894de7f3b38af84acf459959adc1ae" name="abb894de7f3b38af84acf459959adc1ae"></a>
+bool&#160;</td><td class="memItemRight"><b>CB.Menu.InPause</b> (int x, int y)</td></tr>
 <tr class="memitem:ab0807783ba807a2d4a376ba667b3a5db" id="r_ab0807783ba807a2d4a376ba667b3a5db"><td class="memItemLeft"><a id="ab0807783ba807a2d4a376ba667b3a5db" name="ab0807783ba807a2d4a376ba667b3a5db"></a>
 void&#160;</td><td class="memItemRight"><b>CB.Menu.StartNewGame</b> ()</td></tr>
 <tr class="memitem:a8200fc3f7d59c63d74b7c359ac72c8d6" id="r_a8200fc3f7d59c63d74b7c359ac72c8d6"><td class="memItemLeft"><a id="a8200fc3f7d59c63d74b7c359ac72c8d6" name="a8200fc3f7d59c63d74b7c359ac72c8d6"></a>
@@ -786,8 +790,12 @@ bool&#160;</td><td class="memItemRight"><b>CB.Options.PutINIValue</b> (<a class=
 <a class="el" href="classstring.html">string</a>&#160;</td><td class="memItemRight"><b>CB.Path.SplitAfterChar</b> (<a class="el" href="classstring.html">string</a> path, <a class="el" href="classstring.html">string</a> char)</td></tr>
 <tr class="memitem:a59a23f019d12d49d90f1277478c7b8c8" id="r_a59a23f019d12d49d90f1277478c7b8c8"><td class="memItemLeft"><a id="a59a23f019d12d49d90f1277478c7b8c8" name="a59a23f019d12d49d90f1277478c7b8c8"></a>
 <a class="el" href="classB3D_1_1Image.html">B3D::Image</a>&#160;</td><td class="memItemRight"><b>CB.LoadImage</b> (<a class="el" href="classstring.html">string</a> file, float scale=0, int flags=0)</td></tr>
+<tr class="memitem:a74f56f3c7aef61f1c890788de1531784" id="r_a74f56f3c7aef61f1c890788de1531784"><td class="memItemLeft"><a id="a74f56f3c7aef61f1c890788de1531784" name="a74f56f3c7aef61f1c890788de1531784"></a>
+<a class="el" href="classB3D_1_1Image.html">B3D::Image</a>&#160;</td><td class="memItemRight"><b>CB.LoadAnimImage</b> (<a class="el" href="classstring.html">string</a> file, int columns, int rows, int start, int count, float scale=0)</td></tr>
 <tr class="memitem:aa37cf08b7bf37dc16b39c336633270c6" id="r_aa37cf08b7bf37dc16b39c336633270c6"><td class="memItemLeft"><a id="aa37cf08b7bf37dc16b39c336633270c6" name="aa37cf08b7bf37dc16b39c336633270c6"></a>
 <a class="el" href="classB3D_1_1Image.html">B3D::Image</a>&#160;</td><td class="memItemRight"><b>CB.LoadImageHUDScaled</b> (<a class="el" href="classstring.html">string</a> file, int fixedSizeX=0, int fixedSizeY=0)</td></tr>
+<tr class="memitem:a4abdfdd5d5355c0d9c7db13582d01f50" id="r_a4abdfdd5d5355c0d9c7db13582d01f50"><td class="memItemLeft"><a id="a4abdfdd5d5355c0d9c7db13582d01f50" name="a4abdfdd5d5355c0d9c7db13582d01f50"></a>
+<a class="el" href="classB3D_1_1Image.html">B3D::Image</a>&#160;</td><td class="memItemRight"><b>CB.LoadAnimImageHUDScaled</b> (<a class="el" href="classstring.html">string</a> file, int columns, int rows, int start, int count)</td></tr>
 <tr class="memitem:aa9a5986def4b09a4e184eb86b9adf0d4" id="r_aa9a5986def4b09a4e184eb86b9adf0d4"><td class="memItemLeft"><a id="aa9a5986def4b09a4e184eb86b9adf0d4" name="aa9a5986def4b09a4e184eb86b9adf0d4"></a>
 <a class="el" href="classB3D_1_1Mesh.html">B3D::Mesh</a>&#160;</td><td class="memItemRight"><b>CB.LoadMesh</b> (<a class="el" href="classstring.html">string</a> file, <a class="el" href="classB3D_1_1Entity.html">B3D::Entity</a>@ parent)</td></tr>
 <tr class="memitem:adcbf21f13d9648448e3daf8e76f5d6fe" id="r_adcbf21f13d9648448e3daf8e76f5d6fe"><td class="memItemLeft"><a id="adcbf21f13d9648448e3daf8e76f5d6fe" name="adcbf21f13d9648448e3daf8e76f5d6fe"></a>
@@ -885,12 +893,12 @@ float&#160;</td><td class="memItemRight"><b>CB.NPC.ChangeAngleValueForCorrectBon
 void&#160;</td><td class="memItemRight"><b>CB.Door.UpdateAll</b> ()</td></tr>
 <tr class="memitem:a95b41521a48d5293c7ebd3c6989a7f4e" id="r_a95b41521a48d5293c7ebd3c6989a7f4e"><td class="memItemLeft"><a id="a95b41521a48d5293c7ebd3c6989a7f4e" name="a95b41521a48d5293c7ebd3c6989a7f4e"></a>
 void&#160;</td><td class="memItemRight"><b>CB.Door.ActivateKeyCardMessageCooldown</b> ()</td></tr>
-<tr class="memitem:a1b4cd485253599a5392d6c79ed780c53" id="r_a1b4cd485253599a5392d6c79ed780c53"><td class="memItemLeft"><a id="a1b4cd485253599a5392d6c79ed780c53" name="a1b4cd485253599a5392d6c79ed780c53"></a>
-void&#160;</td><td class="memItemRight"><b>CB.Door.HasKeyCardMessage</b> ()</td></tr>
+<tr class="memitem:ab8d13bfadcd44adb6d72a19d468410bf" id="r_ab8d13bfadcd44adb6d72a19d468410bf"><td class="memItemLeft"><a id="ab8d13bfadcd44adb6d72a19d468410bf" name="ab8d13bfadcd44adb6d72a19d468410bf"></a>
+bool&#160;</td><td class="memItemRight"><b>CB.Door.HasKeyCardMessage</b> ()</td></tr>
 <tr class="memitem:a35d6b061f8e29bedf47922ebee6e4e04" id="r_a35d6b061f8e29bedf47922ebee6e4e04"><td class="memItemLeft"><a id="a35d6b061f8e29bedf47922ebee6e4e04" name="a35d6b061f8e29bedf47922ebee6e4e04"></a>
 void&#160;</td><td class="memItemRight"><b>CB.Door.ActivateScannerMessageCooldown</b> ()</td></tr>
-<tr class="memitem:ac7ff4ae6eaeba95c9fc66e0fdcc4d4c5" id="r_ac7ff4ae6eaeba95c9fc66e0fdcc4d4c5"><td class="memItemLeft"><a id="ac7ff4ae6eaeba95c9fc66e0fdcc4d4c5" name="ac7ff4ae6eaeba95c9fc66e0fdcc4d4c5"></a>
-void&#160;</td><td class="memItemRight"><b>CB.Door.HasScannerMessage</b> ()</td></tr>
+<tr class="memitem:a1a772f0328fa49fb1f5a905e1406afca" id="r_a1a772f0328fa49fb1f5a905e1406afca"><td class="memItemLeft"><a id="a1a772f0328fa49fb1f5a905e1406afca" name="a1a772f0328fa49fb1f5a905e1406afca"></a>
+bool&#160;</td><td class="memItemRight"><b>CB.Door.HasScannerMessage</b> ()</td></tr>
 <tr class="memitem:ab5b84f6e41771d66be8e62cbe630cf4b" id="r_ab5b84f6e41771d66be8e62cbe630cf4b"><td class="memItemLeft"><a id="ab5b84f6e41771d66be8e62cbe630cf4b" name="ab5b84f6e41771d66be8e62cbe630cf4b"></a>
 <a class="el" href="classCB_1_1TempTriggerbox.html">CB::TempTriggerbox</a>&#160;</td><td class="memItemRight"><b>CB.TempTriggerbox.get_First</b> () property</td></tr>
 <tr class="memitem:ac9dcc5eb19e87bc0784f93ff1f0cb8e3" id="r_ac9dcc5eb19e87bc0784f93ff1f0cb8e3"><td class="memItemLeft"><a id="ac9dcc5eb19e87bc0784f93ff1f0cb8e3" name="ac9dcc5eb19e87bc0784f93ff1f0cb8e3"></a>
@@ -911,8 +919,6 @@ void&#160;</td><td class="memItemRight"><b>CB.Door.HasScannerMessage</b> ()</td>
 <a class="el" href="classCB_1_1TempWaypoint.html">CB::TempWaypoint</a>&#160;</td><td class="memItemRight"><b>CB.TempWaypoint.get_First</b> () property</td></tr>
 <tr class="memitem:a13c112d0d681fbb8041d564febfb64ae" id="r_a13c112d0d681fbb8041d564febfb64ae"><td class="memItemLeft"><a id="a13c112d0d681fbb8041d564febfb64ae" name="a13c112d0d681fbb8041d564febfb64ae"></a>
 <a class="el" href="classCB_1_1TempWaypoint.html">CB::TempWaypoint</a>&#160;</td><td class="memItemRight"><b>CB.TempWaypoint.get_Last</b> () property</td></tr>
-<tr class="memitem:a485f6e453287a69d687bf5e47b76cee7" id="r_a485f6e453287a69d687bf5e47b76cee7"><td class="memItemLeft"><a id="a485f6e453287a69d687bf5e47b76cee7" name="a485f6e453287a69d687bf5e47b76cee7"></a>
-<a class="el" href="classCB_1_1Waypoint.html">CB::Waypoint</a>&#160;</td><td class="memItemRight"><b>CB.Waypoint.f</b> (float x, float y, float z, <a class="el" href="classCB_1_1Door.html">CB::Door</a>@ door, <a class="el" href="classCB_1_1Room.html">CB::Room</a>@ room)</td></tr>
 <tr class="memitem:a5692ce633a08c304a48a188e668d72d1" id="r_a5692ce633a08c304a48a188e668d72d1"><td class="memItemLeft"><a id="a5692ce633a08c304a48a188e668d72d1" name="a5692ce633a08c304a48a188e668d72d1"></a>
 <a class="el" href="classCB_1_1Triggerbox.html">CB::Triggerbox</a>&#160;</td><td class="memItemRight"><b>CB.Triggerbox.get_First</b> () property</td></tr>
 <tr class="memitem:a69f5f8d3c4521108623abfba02c72917" id="r_a69f5f8d3c4521108623abfba02c72917"><td class="memItemLeft"><a id="a69f5f8d3c4521108623abfba02c72917" name="a69f5f8d3c4521108623abfba02c72917"></a>
@@ -947,10 +953,12 @@ void&#160;</td><td class="memItemRight"><b>CB.Map.PreventRoomOverlaps</b> ()</td
 void&#160;</td><td class="memItemRight"><b>CB.Map.DrawDebug</b> ()</td></tr>
 <tr class="memitem:a371d86265445906b3871f2beaefb854a" id="r_a371d86265445906b3871f2beaefb854a"><td class="memItemLeft"><a id="a371d86265445906b3871f2beaefb854a" name="a371d86265445906b3871f2beaefb854a"></a>
 void&#160;</td><td class="memItemRight"><b>CB.Map.CreateDoors</b> ()</td></tr>
-<tr class="memitem:ae0b9fc2b01e7e71b75a9fa8f33d3c844" id="r_ae0b9fc2b01e7e71b75a9fa8f33d3c844"><td class="memItemLeft"><a id="ae0b9fc2b01e7e71b75a9fa8f33d3c844" name="ae0b9fc2b01e7e71b75a9fa8f33d3c844"></a>
-void&#160;</td><td class="memItemRight"><b>CB.Map.ConnectAdjacentRooms</b> ()</td></tr>
+<tr class="memitem:acd67ead892dbc53da0a058c7a93067b3" id="r_acd67ead892dbc53da0a058c7a93067b3"><td class="memItemLeft"><a id="acd67ead892dbc53da0a058c7a93067b3" name="acd67ead892dbc53da0a058c7a93067b3"></a>
+void&#160;</td><td class="memItemRight"><b>CB.Map.ConnectAdjacentRooms</b> (<a class="el" href="classCB_1_1Room.html">CB::Room</a>@ room)</td></tr>
 <tr class="memitem:a8bf685418cfa1105425141eb594c7a33" id="r_a8bf685418cfa1105425141eb594c7a33"><td class="memItemLeft"><a id="a8bf685418cfa1105425141eb594c7a33" name="a8bf685418cfa1105425141eb594c7a33"></a>
 <a class="el" href="classCB_1_1Room.html">CB::Room</a>&#160;</td><td class="memItemRight"><b>CB.Room.Create</b> (int zone, int shape, float x, float y, float z, int angle, <a class="el" href="classstring.html">string</a> name)</td></tr>
+<tr class="memitem:aa88ce76166c10d48f30c76a3afe71e7e" id="r_aa88ce76166c10d48f30c76a3afe71e7e"><td class="memItemLeft"><a id="aa88ce76166c10d48f30c76a3afe71e7e" name="aa88ce76166c10d48f30c76a3afe71e7e"></a>
+<a class="el" href="classCB_1_1Room.html">CB::Room</a>&#160;</td><td class="memItemRight"><b>CB.Room.Find</b> (<a class="el" href="classstring.html">string</a> name)</td></tr>
 <tr class="memitem:aa2495fcaf93807f8c87d66cef75f6303" id="r_aa2495fcaf93807f8c87d66cef75f6303"><td class="memItemLeft"><a id="aa2495fcaf93807f8c87d66cef75f6303" name="aa2495fcaf93807f8c87d66cef75f6303"></a>
 void&#160;</td><td class="memItemRight"><b>CB.Map.SetupTriggerBoxes</b> (<a class="el" href="classCB_1_1Room.html">CB::Room</a>@ room)</td></tr>
 <tr class="memitem:aa0a7d0378ea914205941d242b9e0c1ec" id="r_aa0a7d0378ea914205941d242b9e0c1ec"><td class="memItemLeft"><a id="aa0a7d0378ea914205941d242b9e0c1ec" name="aa0a7d0378ea914205941d242b9e0c1ec"></a>
@@ -963,6 +971,16 @@ void&#160;</td><td class="memItemRight"><b>CB.Map.SetupTriggerBoxes</b> (<a clas
 <a class="el" href="classCB_1_1Decal.html">CB::Decal</a>&#160;</td><td class="memItemRight"><b>CB.Decal.Create</b> (int id, float x, float y, float z, float pitch, float yaw, float roll)</td></tr>
 <tr class="memitem:ae4bc4993d86b4c817ebe2f304796af78" id="r_ae4bc4993d86b4c817ebe2f304796af78"><td class="memItemLeft"><a id="ae4bc4993d86b4c817ebe2f304796af78" name="ae4bc4993d86b4c817ebe2f304796af78"></a>
 <a class="el" href="classCB_1_1Skybox.html">CB::Skybox</a>&#160;</td><td class="memItemRight"><b>CB.Skybox.Create</b> (<a class="el" href="classstring.html">string</a> filename, <a class="el" href="classB3D_1_1Entity.html">B3D::Entity</a>@ parent=null)</td></tr>
+<tr class="memitem:a15cf362045de436be6378998358ea7a4" id="r_a15cf362045de436be6378998358ea7a4"><td class="memItemLeft"><a id="a15cf362045de436be6378998358ea7a4" name="a15cf362045de436be6378998358ea7a4"></a>
+<a class="el" href="classCB_1_1BodyRegion.html">CB::BodyRegion</a>&#160;</td><td class="memItemRight"><b>CB.BodyRegion.get_First</b> () property</td></tr>
+<tr class="memitem:a491b23b629057c29e9f7b1af240fdf55" id="r_a491b23b629057c29e9f7b1af240fdf55"><td class="memItemLeft"><a id="a491b23b629057c29e9f7b1af240fdf55" name="a491b23b629057c29e9f7b1af240fdf55"></a>
+<a class="el" href="classCB_1_1BodyRegion.html">CB::BodyRegion</a>&#160;</td><td class="memItemRight"><b>CB.BodyRegion.get_Last</b> () property</td></tr>
+<tr class="memitem:a20a2f10f9dbb05bcebb810ade7c48dbe" id="r_a20a2f10f9dbb05bcebb810ade7c48dbe"><td class="memItemLeft"><a id="a20a2f10f9dbb05bcebb810ade7c48dbe" name="a20a2f10f9dbb05bcebb810ade7c48dbe"></a>
+void&#160;</td><td class="memItemRight"><b>CB.BodyRegion.InitializeFromFile</b> (<a class="el" href="classstring.html">string</a> file)</td></tr>
+<tr class="memitem:a592671581ea352f70afcbbb6da009d89" id="r_a592671581ea352f70afcbbb6da009d89"><td class="memItemLeft"><a id="a592671581ea352f70afcbbb6da009d89" name="a592671581ea352f70afcbbb6da009d89"></a>
+void&#160;</td><td class="memItemRight"><b>CB.BodyRegion.Initialize</b> ()</td></tr>
+<tr class="memitem:ac7363bfa0ae35f9e0c746e0622669f17" id="r_ac7363bfa0ae35f9e0c746e0622669f17"><td class="memItemLeft"><a id="ac7363bfa0ae35f9e0c746e0622669f17" name="ac7363bfa0ae35f9e0c746e0622669f17"></a>
+<a class="el" href="classCB_1_1BodyRegion.html">CB::BodyRegion</a>&#160;</td><td class="memItemRight"><b>CB.BodyRegion.Find</b> (<a class="el" href="classstring.html">string</a> name)</td></tr>
 <tr class="memitem:a72ef283afc339671dd63b9a543c8136e" id="r_a72ef283afc339671dd63b9a543c8136e"><td class="memItemLeft"><a id="a72ef283afc339671dd63b9a543c8136e" name="a72ef283afc339671dd63b9a543c8136e"></a>
 <a class="el" href="classCB_1_1ItemTemplate.html">CB::ItemTemplate</a>&#160;</td><td class="memItemRight"><b>CB.ItemTemplate.get_First</b> () property</td></tr>
 <tr class="memitem:aa4ae66f63e266f6b9093d2c2eaaceda0" id="r_aa4ae66f63e266f6b9093d2c2eaaceda0"><td class="memItemLeft"><a id="aa4ae66f63e266f6b9093d2c2eaaceda0" name="aa4ae66f63e266f6b9093d2c2eaaceda0"></a>
@@ -989,8 +1007,14 @@ void&#160;</td><td class="memItemRight"><b>CB.ItemTemplate.Initialize</b> ()</td
 <a class="el" href="classCB_1_1Item.html">CB::Item</a>&#160;</td><td class="memItemRight"><b>CB.Item.CreateCup</b> (<a class="el" href="classstring.html">string</a> drinkName, float x, float y, float z, int r, int g, int b, float a=1)</td></tr>
 <tr class="memitem:ab72ce9fe51f35ed8c441b9c619f6dc40" id="r_ab72ce9fe51f35ed8c441b9c619f6dc40"><td class="memItemLeft"><a id="ab72ce9fe51f35ed8c441b9c619f6dc40" name="ab72ce9fe51f35ed8c441b9c619f6dc40"></a>
 void&#160;</td><td class="memItemRight"><b>CB.Item.UpdateAll</b> ()</td></tr>
-<tr class="memitem:a29b68380f10fd9b839d12ae0587b2409" id="r_a29b68380f10fd9b839d12ae0587b2409"><td class="memItemLeft"><a id="a29b68380f10fd9b839d12ae0587b2409" name="a29b68380f10fd9b839d12ae0587b2409"></a>
-void&#160;</td><td class="memItemRight"><b>CB.Player.SliceOffHands</b> ()</td></tr>
+<tr class="memitem:ab1cff71af63fc30773a1596e03a67492" id="r_ab1cff71af63fc30773a1596e03a67492"><td class="memItemLeft"><a id="ab1cff71af63fc30773a1596e03a67492" name="ab1cff71af63fc30773a1596e03a67492"></a>
+<a class="el" href="classCB_1_1Item.html">CB::Item</a>&#160;</td><td class="memItemRight"><b>CB.Item.Find</b> (<a class="el" href="classstring.html">string</a> name)</td></tr>
+<tr class="memitem:a7bedfd9364565020c2cdb83cd39bc54f" id="r_a7bedfd9364565020c2cdb83cd39bc54f"><td class="memItemLeft"><a id="a7bedfd9364565020c2cdb83cd39bc54f" name="a7bedfd9364565020c2cdb83cd39bc54f"></a>
+<a class="el" href="classCB_1_1Item.html">CB::Item</a>&#160;</td><td class="memItemRight"><b>CB.Item.FindByGroup</b> (<a class="el" href="classstring.html">string</a> group)</td></tr>
+<tr class="memitem:a3048a8008784bc847634566f2fce3fd0" id="r_a3048a8008784bc847634566f2fce3fd0"><td class="memItemLeft"><a id="a3048a8008784bc847634566f2fce3fd0" name="a3048a8008784bc847634566f2fce3fd0"></a>
+bool&#160;</td><td class="memItemRight"><b>CB.Player.HasItem</b> (<a class="el" href="classstring.html">string</a> name)</td></tr>
+<tr class="memitem:ad921a36e6e3d2e672e6dfcc8c1d445e9" id="r_ad921a36e6e3d2e672e6dfcc8c1d445e9"><td class="memItemLeft"><a id="ad921a36e6e3d2e672e6dfcc8c1d445e9" name="ad921a36e6e3d2e672e6dfcc8c1d445e9"></a>
+bool&#160;</td><td class="memItemRight"><b>CB.Player.HasItemFromGroup</b> (<a class="el" href="classstring.html">string</a> group)</td></tr>
 <tr class="memitem:a2104c8c30f0dd0c6126bc5a2800d91da" id="r_a2104c8c30f0dd0c6126bc5a2800d91da"><td class="memItemLeft"><a id="a2104c8c30f0dd0c6126bc5a2800d91da" name="a2104c8c30f0dd0c6126bc5a2800d91da"></a>
 void&#160;</td><td class="memItemRight"><b>CB.Player.MoveToPocketDimension</b> ()</td></tr>
 <tr class="memitem:a680f5063814b011dcce19e1577470bf0" id="r_a680f5063814b011dcce19e1577470bf0"><td class="memItemLeft"><a id="a680f5063814b011dcce19e1577470bf0" name="a680f5063814b011dcce19e1577470bf0"></a>
@@ -1047,8 +1071,8 @@ void&#160;</td><td class="memItemRight"><b>CB.Event.UpdateAll</b> ()</td></tr>
 void&#160;</td><td class="memItemRight"><b>CB.Event.UpdateDimension1499</b> ()</td></tr>
 <tr class="memitem:a5f9ed4208e02f20b58f156ffbc0c9204" id="r_a5f9ed4208e02f20b58f156ffbc0c9204"><td class="memItemLeft"><a id="a5f9ed4208e02f20b58f156ffbc0c9204" name="a5f9ed4208e02f20b58f156ffbc0c9204"></a>
 void&#160;</td><td class="memItemRight"><b>CB.Event.UpdateEndings</b> ()</td></tr>
-<tr class="memitem:a9f60ea065b794ce96bdaf1b197d95ab0" id="r_a9f60ea065b794ce96bdaf1b197d95ab0"><td class="memItemLeft"><a id="a9f60ea065b794ce96bdaf1b197d95ab0" name="a9f60ea065b794ce96bdaf1b197d95ab0"></a>
-void&#160;</td><td class="memItemRight"><b>CB.Event.IsIn914Input</b> (<a class="el" href="classCB_1_1Room.html">CB::Room</a>@ room, float x, float y, float z)</td></tr>
+<tr class="memitem:ae23d22845b42eb0a038b59d2551ccb63" id="r_ae23d22845b42eb0a038b59d2551ccb63"><td class="memItemLeft"><a id="ae23d22845b42eb0a038b59d2551ccb63" name="ae23d22845b42eb0a038b59d2551ccb63"></a>
+bool&#160;</td><td class="memItemRight"><b>CB.Event.IsIn914Input</b> (<a class="el" href="classCB_1_1Room.html">CB::Room</a>@ room, float x, float y, float z)</td></tr>
 <tr class="memitem:a498a9e6404e971b1af01065e4fc3cc15" id="r_a498a9e6404e971b1af01065e4fc3cc15"><td class="memItemLeft"><a id="a498a9e6404e971b1af01065e4fc3cc15" name="a498a9e6404e971b1af01065e4fc3cc15"></a>
 <a class="el" href="classCB_1_1SubtitleBox.html">CB::SubtitleBox</a>&#160;</td><td class="memItemRight"><b>CB.SubtitleBox.get_First</b> () property</td></tr>
 <tr class="memitem:a4becd4faee959aecf6b6e8c490e8a06e" id="r_a4becd4faee959aecf6b6e8c490e8a06e"><td class="memItemLeft"><a id="a4becd4faee959aecf6b6e8c490e8a06e" name="a4becd4faee959aecf6b6e8c490e8a06e"></a>
@@ -1123,8 +1147,8 @@ void&#160;</td><td class="memItemRight"><b>CB.Subtitles.LoadTokens</b> (<a class
 void&#160;</td><td class="memItemRight"><b>CB.Subtitles.CreateToken</b> (<a class="el" href="classCB_1_1SubtitleEntry.html">CB::SubtitleEntry</a>@ entry, <a class="el" href="classstring.html">string</a> soundPathGroup, int tokenType)</td></tr>
 <tr class="memitem:ada79192ac25f6ec5265903977d8770f4" id="r_ada79192ac25f6ec5265903977d8770f4"><td class="memItemLeft"><a id="ada79192ac25f6ec5265903977d8770f4" name="ada79192ac25f6ec5265903977d8770f4"></a>
 <a class="el" href="classCB_1_1SubtitleToken.html">CB::SubtitleToken</a>&#160;</td><td class="memItemRight"><b>CB.Subtitles.GetToken</b> (<a class="el" href="classstring.html">string</a> soundPath)</td></tr>
-<tr class="memitem:acf3290b964220a3e96824cfb25c13cb8" id="r_acf3290b964220a3e96824cfb25c13cb8"><td class="memItemLeft"><a id="acf3290b964220a3e96824cfb25c13cb8" name="acf3290b964220a3e96824cfb25c13cb8"></a>
-<a class="el" href="classstring.html">string</a>&#160;</td><td class="memItemRight"><b>CB.Subtitles.ParseSettings</b> (<a class="el" href="classCB_1_1SubtitleEntry.html">CB::SubtitleEntry</a>@ entry, <a class="el" href="classstring.html">string</a> txt, bool isCaption=false)</td></tr>
+<tr class="memitem:a4831c42f4d956a74b06ce3f3d9b76de5" id="r_a4831c42f4d956a74b06ce3f3d9b76de5"><td class="memItemLeft"><a id="a4831c42f4d956a74b06ce3f3d9b76de5" name="a4831c42f4d956a74b06ce3f3d9b76de5"></a>
+<a class="el" href="classstring.html">string</a>&#160;</td><td class="memItemRight"><b>CB.Subtitles.ParseSettings</b> (<a class="el" href="classCB_1_1SubtitleEntry.html">CB::SubtitleEntry</a>@ entry, <a class="el" href="classstring.html">string</a> txt)</td></tr>
 <tr class="memitem:a63825d96b7783567056bfec46667bfb5" id="r_a63825d96b7783567056bfec46667bfb5"><td class="memItemLeft"><a id="a63825d96b7783567056bfec46667bfb5" name="a63825d96b7783567056bfec46667bfb5"></a>
 bool&#160;</td><td class="memItemRight"><b>CB.Subtitles.ApplyDataSetting</b> (<a class="el" href="classstring.html">string</a> key, <a class="el" href="classstring.html">string</a> value, <a class="el" href="classCB_1_1SubtitleEntry.html">CB::SubtitleEntry</a>@ entry)</td></tr>
 <tr class="memitem:abee82abd0941c3c276bcd62595090e50" id="r_abee82abd0941c3c276bcd62595090e50"><td class="memItemLeft"><a id="abee82abd0941c3c276bcd62595090e50" name="abee82abd0941c3c276bcd62595090e50"></a>
@@ -1329,6 +1353,8 @@ bool&#160;</td><td class="memItemRight"><b>CB.Options.SteamRichPresenceEnabled</
 bool&#160;</td><td class="memItemRight"><b>CB.Options.DiscordRichPresenceEnabled</b></td></tr>
 <tr class="memitem:a2c3d24e39c18f7b80728dda7c8c75f11" id="r_a2c3d24e39c18f7b80728dda7c8c75f11"><td class="memItemLeft"><a id="a2c3d24e39c18f7b80728dda7c8c75f11" name="a2c3d24e39c18f7b80728dda7c8c75f11"></a>
 bool&#160;</td><td class="memItemRight"><b>CB.Options.ModsEnabled</b></td></tr>
+<tr class="memitem:ac5cdd4a4501da2d3009a0efc40baefdf" id="r_ac5cdd4a4501da2d3009a0efc40baefdf"><td class="memItemLeft"><a id="ac5cdd4a4501da2d3009a0efc40baefdf" name="ac5cdd4a4501da2d3009a0efc40baefdf"></a>
+bool&#160;</td><td class="memItemRight"><b>CB.Options.EventsEnabled</b></td></tr>
 <tr class="memitem:a88b1a26ecacf94d61d00b89defeeab45" id="r_a88b1a26ecacf94d61d00b89defeeab45"><td class="memItemLeft"><a id="a88b1a26ecacf94d61d00b89defeeab45" name="a88b1a26ecacf94d61d00b89defeeab45"></a>
 bool&#160;</td><td class="memItemRight"><b>CB.Options.IntroEnabled</b></td></tr>
 <tr class="memitem:a60e73ed541eb8740440824dd8f9cac82" id="r_a60e73ed541eb8740440824dd8f9cac82"><td class="memItemLeft"><a id="a60e73ed541eb8740440824dd8f9cac82" name="a60e73ed541eb8740440824dd8f9cac82"></a>
@@ -1397,6 +1423,8 @@ int&#160;</td><td class="memItemRight"><b>CB.Options.KeyCrouch</b></td></tr>
 int&#160;</td><td class="memItemRight"><b>CB.Options.KeySave</b></td></tr>
 <tr class="memitem:a32406477bb1ba0fffcfa3d70c004a40d" id="r_a32406477bb1ba0fffcfa3d70c004a40d"><td class="memItemLeft"><a id="a32406477bb1ba0fffcfa3d70c004a40d" name="a32406477bb1ba0fffcfa3d70c004a40d"></a>
 int&#160;</td><td class="memItemRight"><b>CB.Options.KeyConsole</b></td></tr>
+<tr class="memitem:a8f8f407f914ec045c55542e962e3ee8d" id="r_a8f8f407f914ec045c55542e962e3ee8d"><td class="memItemLeft"><a id="a8f8f407f914ec045c55542e962e3ee8d" name="a8f8f407f914ec045c55542e962e3ee8d"></a>
+int&#160;</td><td class="memItemRight"><b>CB.Options.KeyShowMouse</b></td></tr>
 <tr class="memitem:a30c80a335f3c2189a2ac1f8a3f73b707" id="r_a30c80a335f3c2189a2ac1f8a3f73b707"><td class="memItemLeft"><a id="a30c80a335f3c2189a2ac1f8a3f73b707" name="a30c80a335f3c2189a2ac1f8a3f73b707"></a>
 bool&#160;</td><td class="memItemRight"><b>CB.Options.MoveInputCancelling</b></td></tr>
 <tr class="memitem:a6b559fa2bd13b2a5ea34cf1c91b8608d" id="r_a6b559fa2bd13b2a5ea34cf1c91b8608d"><td class="memItemLeft"><a id="a6b559fa2bd13b2a5ea34cf1c91b8608d" name="a6b559fa2bd13b2a5ea34cf1c91b8608d"></a>
@@ -1423,8 +1451,8 @@ bool&#160;</td><td class="memItemRight"><b>CB.Options.ConsoleAutoOpen</b></td></
 bool&#160;</td><td class="memItemRight"><b>CB.Options.SpeedRunMode</b></td></tr>
 <tr class="memitem:a42ab4c1938d43e54301e4c04641c4f49" id="r_a42ab4c1938d43e54301e4c04641c4f49"><td class="memItemLeft"><a id="a42ab4c1938d43e54301e4c04641c4f49" name="a42ab4c1938d43e54301e4c04641c4f49"></a>
 bool&#160;</td><td class="memItemRight"><b>CB.Options.NumericSeeds</b></td></tr>
-<tr class="memitem:ab384d719da8f91ebda2b7944dca84754" id="r_ab384d719da8f91ebda2b7944dca84754"><td class="memItemLeft"><a id="ab384d719da8f91ebda2b7944dca84754" name="ab384d719da8f91ebda2b7944dca84754"></a>
-bool&#160;</td><td class="memItemRight"><b>CB.Options.KeepDuplicateSaveCount</b></td></tr>
+<tr class="memitem:a9db46fab070d81d4a7dfa5d747cea44b" id="r_a9db46fab070d81d4a7dfa5d747cea44b"><td class="memItemLeft"><a id="a9db46fab070d81d4a7dfa5d747cea44b" name="a9db46fab070d81d4a7dfa5d747cea44b"></a>
+int&#160;</td><td class="memItemRight"><b>CB.Options.KeepDuplicateSaveCount</b></td></tr>
 <tr class="memitem:a817e772a266355802d1ab745a57b72a7" id="r_a817e772a266355802d1ab745a57b72a7"><td class="memItemLeft"><a id="a817e772a266355802d1ab745a57b72a7" name="a817e772a266355802d1ab745a57b72a7"></a>
 bool&#160;</td><td class="memItemRight"><b>CB.Options.HideIncompatibleSaves</b></td></tr>
 <tr class="memitem:a1f9ee92bb092f8088fa40055a23894b2" id="r_a1f9ee92bb092f8088fa40055a23894b2"><td class="memItemLeft"><a id="a1f9ee92bb092f8088fa40055a23894b2" name="a1f9ee92bb092f8088fa40055a23894b2"></a>
@@ -1471,28 +1499,28 @@ bool&#160;</td><td class="memItemRight"><b>CB.Input.MouseUp1</b></td></tr>
 <a class="el" href="classB3D_1_1Effect.html">B3D::Effect</a>&#160;</td><td class="memItemRight"><b>CB.Effect.Internal.Active</b></td></tr>
 <tr class="memitem:a3fa5af67373a9e05e8afb4179cf3ccb1" id="r_a3fa5af67373a9e05e8afb4179cf3ccb1"><td class="memItemLeft"><a id="a3fa5af67373a9e05e8afb4179cf3ccb1" name="a3fa5af67373a9e05e8afb4179cf3ccb1"></a>
 <a class="el" href="classB3D_1_1Texture.html">B3D::Texture</a>&#160;</td><td class="memItemRight"><b>CB.Effect.Internal.ScreenTexture</b></td></tr>
-<tr class="memitem:a5a08ec54b2b44fc36e20aea78dddcd9c" id="r_a5a08ec54b2b44fc36e20aea78dddcd9c"><td class="memItemLeft"><a id="a5a08ec54b2b44fc36e20aea78dddcd9c" name="a5a08ec54b2b44fc36e20aea78dddcd9c"></a>
-int&#160;</td><td class="memItemRight"><b>CB.Effect.Internal.PixelWidth</b></td></tr>
-<tr class="memitem:a2cc4960d7554a4280f6dc8ce924fed1f" id="r_a2cc4960d7554a4280f6dc8ce924fed1f"><td class="memItemLeft"><a id="a2cc4960d7554a4280f6dc8ce924fed1f" name="a2cc4960d7554a4280f6dc8ce924fed1f"></a>
-int&#160;</td><td class="memItemRight"><b>CB.Effect.Internal.PixelHeight</b></td></tr>
-<tr class="memitem:a7d92ac6f67bb0c32c7021cf51436855f" id="r_a7d92ac6f67bb0c32c7021cf51436855f"><td class="memItemLeft"><a id="a7d92ac6f67bb0c32c7021cf51436855f" name="a7d92ac6f67bb0c32c7021cf51436855f"></a>
-carray&lt; <a class="el" href="classCB_1_1ParticleTemplate.html">CB::ParticleTemplate</a>@&gt;&#160;</td><td class="memItemRight"><b>CB.Templates</b></td></tr>
-<tr class="memitem:a31ac1f0b76bd7d1ca0217179a983a8b6" id="r_a31ac1f0b76bd7d1ca0217179a983a8b6"><td class="memItemLeft"><a id="a31ac1f0b76bd7d1ca0217179a983a8b6" name="a31ac1f0b76bd7d1ca0217179a983a8b6"></a>
-<a class="el" href="classCB_1_1ParticleTemplate.html">CB::ParticleTemplate</a>&#160;</td><td class="memItemRight"><b>CB.Spark</b></td></tr>
-<tr class="memitem:afb470cd474becb39d2f62bdf425ca6d1" id="r_afb470cd474becb39d2f62bdf425ca6d1"><td class="memItemLeft"><a id="afb470cd474becb39d2f62bdf425ca6d1" name="afb470cd474becb39d2f62bdf425ca6d1"></a>
-<a class="el" href="classCB_1_1ParticleTemplate.html">CB::ParticleTemplate</a>&#160;</td><td class="memItemRight"><b>CB.VentSmoke</b></td></tr>
-<tr class="memitem:a0ff1b3827bae9fbbf6eaac638c3e4375" id="r_a0ff1b3827bae9fbbf6eaac638c3e4375"><td class="memItemLeft"><a id="a0ff1b3827bae9fbbf6eaac638c3e4375" name="a0ff1b3827bae9fbbf6eaac638c3e4375"></a>
-<a class="el" href="classCB_1_1ParticleTemplate.html">CB::ParticleTemplate</a>&#160;</td><td class="memItemRight"><b>CB.BigDoorSmashDust</b></td></tr>
-<tr class="memitem:a042896ad514570f83eb867d6608c2c18" id="r_a042896ad514570f83eb867d6608c2c18"><td class="memItemLeft"><a id="a042896ad514570f83eb867d6608c2c18" name="a042896ad514570f83eb867d6608c2c18"></a>
-<a class="el" href="classCB_1_1ParticleTemplate.html">CB::ParticleTemplate</a>&#160;</td><td class="memItemRight"><b>CB.ConfettiGreen</b></td></tr>
-<tr class="memitem:a617b424d2c5ff1e343f9e4d9d1bb3162" id="r_a617b424d2c5ff1e343f9e4d9d1bb3162"><td class="memItemLeft"><a id="a617b424d2c5ff1e343f9e4d9d1bb3162" name="a617b424d2c5ff1e343f9e4d9d1bb3162"></a>
-<a class="el" href="classCB_1_1ParticleTemplate.html">CB::ParticleTemplate</a>&#160;</td><td class="memItemRight"><b>CB.ConfettiRed</b></td></tr>
-<tr class="memitem:a74444be931af1b912bcb74290ad9a7f9" id="r_a74444be931af1b912bcb74290ad9a7f9"><td class="memItemLeft"><a id="a74444be931af1b912bcb74290ad9a7f9" name="a74444be931af1b912bcb74290ad9a7f9"></a>
-<a class="el" href="classCB_1_1ParticleTemplate.html">CB::ParticleTemplate</a>&#160;</td><td class="memItemRight"><b>CB.ConfettiPurple</b></td></tr>
-<tr class="memitem:a0c6815fdd270e32ec3a6377fd583024d" id="r_a0c6815fdd270e32ec3a6377fd583024d"><td class="memItemLeft"><a id="a0c6815fdd270e32ec3a6377fd583024d" name="a0c6815fdd270e32ec3a6377fd583024d"></a>
-<a class="el" href="classCB_1_1ParticleTemplate.html">CB::ParticleTemplate</a>&#160;</td><td class="memItemRight"><b>CB.ConfettiYellow</b></td></tr>
-<tr class="memitem:ad0f9c2b4b26e7914880a1db7efd99024" id="r_ad0f9c2b4b26e7914880a1db7efd99024"><td class="memItemLeft"><a id="ad0f9c2b4b26e7914880a1db7efd99024" name="ad0f9c2b4b26e7914880a1db7efd99024"></a>
-<a class="el" href="classCB_1_1ParticleTemplate.html">CB::ParticleTemplate</a>&#160;</td><td class="memItemRight"><b>CB.ConfettiBlue</b></td></tr>
+<tr class="memitem:ad35ddb7373d2cc89b5ddddc01c77d126" id="r_ad35ddb7373d2cc89b5ddddc01c77d126"><td class="memItemLeft"><a id="ad35ddb7373d2cc89b5ddddc01c77d126" name="ad35ddb7373d2cc89b5ddddc01c77d126"></a>
+float&#160;</td><td class="memItemRight"><b>CB.Effect.Internal.PixelWidth</b></td></tr>
+<tr class="memitem:a55427b53c30b4e568d2018d309f61b3a" id="r_a55427b53c30b4e568d2018d309f61b3a"><td class="memItemLeft"><a id="a55427b53c30b4e568d2018d309f61b3a" name="a55427b53c30b4e568d2018d309f61b3a"></a>
+float&#160;</td><td class="memItemRight"><b>CB.Effect.Internal.PixelHeight</b></td></tr>
+<tr class="memitem:a0bcb3e2ae9ba4752b19330cecc55244f" id="r_a0bcb3e2ae9ba4752b19330cecc55244f"><td class="memItemLeft"><a id="a0bcb3e2ae9ba4752b19330cecc55244f" name="a0bcb3e2ae9ba4752b19330cecc55244f"></a>
+carray&lt; <a class="el" href="classCB_1_1ParticleTemplate.html">CB::ParticleTemplate</a>@&gt;&#160;</td><td class="memItemRight"><b>CB.Particles.Templates</b></td></tr>
+<tr class="memitem:aba351a236679f6d0adfd79eca67f5380" id="r_aba351a236679f6d0adfd79eca67f5380"><td class="memItemLeft"><a id="aba351a236679f6d0adfd79eca67f5380" name="aba351a236679f6d0adfd79eca67f5380"></a>
+<a class="el" href="classCB_1_1ParticleTemplate.html">CB::ParticleTemplate</a>&#160;</td><td class="memItemRight"><b>CB.Particles.Spark</b></td></tr>
+<tr class="memitem:a18f6504c1e543bb0eb3fa2f69bd50854" id="r_a18f6504c1e543bb0eb3fa2f69bd50854"><td class="memItemLeft"><a id="a18f6504c1e543bb0eb3fa2f69bd50854" name="a18f6504c1e543bb0eb3fa2f69bd50854"></a>
+<a class="el" href="classCB_1_1ParticleTemplate.html">CB::ParticleTemplate</a>&#160;</td><td class="memItemRight"><b>CB.Particles.VentSmoke</b></td></tr>
+<tr class="memitem:a08a39c7d616a0a5801db2bfbfff41179" id="r_a08a39c7d616a0a5801db2bfbfff41179"><td class="memItemLeft"><a id="a08a39c7d616a0a5801db2bfbfff41179" name="a08a39c7d616a0a5801db2bfbfff41179"></a>
+<a class="el" href="classCB_1_1ParticleTemplate.html">CB::ParticleTemplate</a>&#160;</td><td class="memItemRight"><b>CB.Particles.BigDoorSmashDust</b></td></tr>
+<tr class="memitem:aeeabcc5d11ad84e5cba6e5054709cbdf" id="r_aeeabcc5d11ad84e5cba6e5054709cbdf"><td class="memItemLeft"><a id="aeeabcc5d11ad84e5cba6e5054709cbdf" name="aeeabcc5d11ad84e5cba6e5054709cbdf"></a>
+<a class="el" href="classCB_1_1ParticleTemplate.html">CB::ParticleTemplate</a>&#160;</td><td class="memItemRight"><b>CB.Particles.ConfettiGreen</b></td></tr>
+<tr class="memitem:a2e33fcd2a2d43bc985a1999ebf71f3ee" id="r_a2e33fcd2a2d43bc985a1999ebf71f3ee"><td class="memItemLeft"><a id="a2e33fcd2a2d43bc985a1999ebf71f3ee" name="a2e33fcd2a2d43bc985a1999ebf71f3ee"></a>
+<a class="el" href="classCB_1_1ParticleTemplate.html">CB::ParticleTemplate</a>&#160;</td><td class="memItemRight"><b>CB.Particles.ConfettiRed</b></td></tr>
+<tr class="memitem:a167319d0e799147cdbed71646fecac1a" id="r_a167319d0e799147cdbed71646fecac1a"><td class="memItemLeft"><a id="a167319d0e799147cdbed71646fecac1a" name="a167319d0e799147cdbed71646fecac1a"></a>
+<a class="el" href="classCB_1_1ParticleTemplate.html">CB::ParticleTemplate</a>&#160;</td><td class="memItemRight"><b>CB.Particles.ConfettiPurple</b></td></tr>
+<tr class="memitem:a0d30c3f94022b9234b73d2cfd8b50ddd" id="r_a0d30c3f94022b9234b73d2cfd8b50ddd"><td class="memItemLeft"><a id="a0d30c3f94022b9234b73d2cfd8b50ddd" name="a0d30c3f94022b9234b73d2cfd8b50ddd"></a>
+<a class="el" href="classCB_1_1ParticleTemplate.html">CB::ParticleTemplate</a>&#160;</td><td class="memItemRight"><b>CB.Particles.ConfettiYellow</b></td></tr>
+<tr class="memitem:af1766718964adb4724215d6fe5d4b391" id="r_af1766718964adb4724215d6fe5d4b391"><td class="memItemLeft"><a id="af1766718964adb4724215d6fe5d4b391" name="af1766718964adb4724215d6fe5d4b391"></a>
+<a class="el" href="classCB_1_1ParticleTemplate.html">CB::ParticleTemplate</a>&#160;</td><td class="memItemRight"><b>CB.Particles.ConfettiBlue</b></td></tr>
 <tr class="memitem:abb2c17b39cf0800ea345d12fb41bdbe8" id="r_abb2c17b39cf0800ea345d12fb41bdbe8"><td class="memItemLeft"><a id="abb2c17b39cf0800ea345d12fb41bdbe8" name="abb2c17b39cf0800ea345d12fb41bdbe8"></a>
 <a class="el" href="classB3D_1_1Camera.html">B3D::Camera</a>&#160;</td><td class="memItemRight"><b>CB.Particles.Internal.Camera</b></td></tr>
 <tr class="memitem:ada689117c83681cddf083f56f938390a" id="r_ada689117c83681cddf083f56f938390a"><td class="memItemLeft"><a id="ada689117c83681cddf083f56f938390a" name="ada689117c83681cddf083f56f938390a"></a>
@@ -1525,6 +1553,8 @@ dim2&lt; int &gt;&#160;</td><td class="memItemRight"><b>CB.Map.MaxPositions</b><
 <a class="el" href="classB3D_1_1Pivot.html">B3D::Pivot</a>&#160;</td><td class="memItemRight"><b>CB.Player.Head</b></td></tr>
 <tr class="memitem:ad71e6f51dab95d4a4e44f99aa7728dee" id="r_ad71e6f51dab95d4a4e44f99aa7728dee"><td class="memItemLeft"><a id="ad71e6f51dab95d4a4e44f99aa7728dee" name="ad71e6f51dab95d4a4e44f99aa7728dee"></a>
 float&#160;</td><td class="memItemRight"><b>CB.Player.KillTimer</b></td></tr>
+<tr class="memitem:a0b26ff0d85816ac72407bf2b27f422dc" id="r_a0b26ff0d85816ac72407bf2b27f422dc"><td class="memItemLeft"><a id="a0b26ff0d85816ac72407bf2b27f422dc" name="a0b26ff0d85816ac72407bf2b27f422dc"></a>
+float&#160;</td><td class="memItemRight"><b>CB.Player.PrevKillTimer</b></td></tr>
 <tr class="memitem:a02f1954a9eb9adc5bf506f7a9f83eef4" id="r_a02f1954a9eb9adc5bf506f7a9f83eef4"><td class="memItemLeft"><a id="a02f1954a9eb9adc5bf506f7a9f83eef4" name="a02f1954a9eb9adc5bf506f7a9f83eef4"></a>
 int&#160;</td><td class="memItemRight"><b>CB.Player.KillAnimation</b></td></tr>
 <tr class="memitem:acb32fbda9c90305af3e93c01a8bd641d" id="r_acb32fbda9c90305af3e93c01a8bd641d"><td class="memItemLeft"><a id="acb32fbda9c90305af3e93c01a8bd641d" name="acb32fbda9c90305af3e93c01a8bd641d"></a>
@@ -1585,8 +1615,6 @@ int&#160;</td><td class="memItemRight"><b>CB.Player.WearingHazmat</b></td></tr>
 int&#160;</td><td class="memItemRight"><b>CB.Player.WearingVest</b></td></tr>
 <tr class="memitem:a534024a2c14fd2c0991da604ef8e371c" id="r_a534024a2c14fd2c0991da604ef8e371c"><td class="memItemLeft"><a id="a534024a2c14fd2c0991da604ef8e371c" name="a534024a2c14fd2c0991da604ef8e371c"></a>
 int&#160;</td><td class="memItemRight"><b>CB.Player.Wearing714</b></td></tr>
-<tr class="memitem:ad9ee6db32489801ec1fa3f32519ac1d4" id="r_ad9ee6db32489801ec1fa3f32519ac1d4"><td class="memItemLeft"><a id="ad9ee6db32489801ec1fa3f32519ac1d4" name="ad9ee6db32489801ec1fa3f32519ac1d4"></a>
-int&#160;</td><td class="memItemRight"><b>CB.Player.WearingPumpkin</b></td></tr>
 <tr class="memitem:ae4be7d66bbce17b27321eb2efe0a9045" id="r_ae4be7d66bbce17b27321eb2efe0a9045"><td class="memItemLeft"><a id="ae4be7d66bbce17b27321eb2efe0a9045" name="ae4be7d66bbce17b27321eb2efe0a9045"></a>
 int&#160;</td><td class="memItemRight"><b>CB.Player.WearingNightVision</b></td></tr>
 <tr class="memitem:ae95c1ff069a47cc22de1428f9551e9ff" id="r_ae95c1ff069a47cc22de1428f9551e9ff"><td class="memItemLeft"><a id="ae95c1ff069a47cc22de1428f9551e9ff" name="ae95c1ff069a47cc22de1428f9551e9ff"></a>
@@ -1595,8 +1623,6 @@ float&#160;</td><td class="memItemRight"><b>CB.Player.NVTimer</b></td></tr>
 bool&#160;</td><td class="memItemRight"><b>CB.Player.SuperMan</b></td></tr>
 <tr class="memitem:a42ee80999b67acf22715aa2125325540" id="r_a42ee80999b67acf22715aa2125325540"><td class="memItemLeft"><a id="a42ee80999b67acf22715aa2125325540" name="a42ee80999b67acf22715aa2125325540"></a>
 float&#160;</td><td class="memItemRight"><b>CB.Player.SuperManTimer</b></td></tr>
-<tr class="memitem:abfe807f6186ee5dd6aa46ced77a7239f" id="r_abfe807f6186ee5dd6aa46ced77a7239f"><td class="memItemLeft"><a id="abfe807f6186ee5dd6aa46ced77a7239f" name="abfe807f6186ee5dd6aa46ced77a7239f"></a>
-bool&#160;</td><td class="memItemRight"><b>CB.Player.LostHands</b></td></tr>
 <tr class="memitem:af33496bc15124e0646807864f8027f42" id="r_af33496bc15124e0646807864f8027f42"><td class="memItemLeft"><a id="af33496bc15124e0646807864f8027f42" name="af33496bc15124e0646807864f8027f42"></a>
 float&#160;</td><td class="memItemRight"><b>CB.Player.Injuries</b></td></tr>
 <tr class="memdesc:af33496bc15124e0646807864f8027f42"><td class="mdescLeft">&#160;</td><td class="mdescRight">How injured the player character currently is, values above 1 incur bloodloss over time. <br /></td></tr>
@@ -1645,6 +1671,8 @@ float&#160;</td><td class="memItemRight"><b>CB.Player.NoClipSpeed</b></td></tr>
 float&#160;</td><td class="memItemRight"><b>CB.Player.CoffinDistance</b></td></tr>
 <tr class="memitem:a40f60c2ffe4430950d2ff30f4e26d73b" id="r_a40f60c2ffe4430950d2ff30f4e26d73b"><td class="memItemLeft"><a id="a40f60c2ffe4430950d2ff30f4e26d73b" name="a40f60c2ffe4430950d2ff30f4e26d73b"></a>
 float&#160;</td><td class="memItemRight"><b>CB.Player.PlayerSoundVolume</b></td></tr>
+<tr class="memitem:aa9e2f5d319711908ee3f537c67dfdf85" id="r_aa9e2f5d319711908ee3f537c67dfdf85"><td class="memItemLeft"><a id="aa9e2f5d319711908ee3f537c67dfdf85" name="aa9e2f5d319711908ee3f537c67dfdf85"></a>
+<a class="el" href="classCB_1_1Inventory.html">CB::Inventory</a>&#160;</td><td class="memItemRight"><b>CB.Player.Inventory</b></td></tr>
 <tr class="memitem:a250e51b96531e807feea6d0188add526" id="r_a250e51b96531e807feea6d0188add526"><td class="memItemLeft"><a id="a250e51b96531e807feea6d0188add526" name="a250e51b96531e807feea6d0188add526"></a>
 int&#160;</td><td class="memItemRight"><b>CB.Player.ItemAmount</b></td></tr>
 <tr class="memitem:a70770fd6efaa6373d38b004a7472d5ff" id="r_a70770fd6efaa6373d38b004a7472d5ff"><td class="memItemLeft"><a id="a70770fd6efaa6373d38b004a7472d5ff" name="a70770fd6efaa6373d38b004a7472d5ff"></a>
@@ -1655,6 +1683,8 @@ int&#160;</td><td class="memItemRight"><b>CB.Player.ItemAmount</b></td></tr>
 bool&#160;</td><td class="memItemRight"><b>CB.Player.InventoryOpen</b></td></tr>
 <tr class="memitem:a3ad1734252d219a21640f7756a688cf0" id="r_a3ad1734252d219a21640f7756a688cf0"><td class="memItemLeft"><a id="a3ad1734252d219a21640f7756a688cf0" name="a3ad1734252d219a21640f7756a688cf0"></a>
 <a class="el" href="classCB_1_1Item.html">CB::Item</a>&#160;</td><td class="memItemRight"><b>CB.Player.OpenInventoryItem</b></td></tr>
+<tr class="memitem:a2e63d3393248d2367f1293b948e78b46" id="r_a2e63d3393248d2367f1293b948e78b46"><td class="memItemLeft"><a id="a2e63d3393248d2367f1293b948e78b46" name="a2e63d3393248d2367f1293b948e78b46"></a>
+int&#160;</td><td class="memItemRight"><b>CB.Player.OccupiedBodySlots</b></td></tr>
 <tr class="memitem:abed3467049c058e7618e0671fc5824b0" id="r_abed3467049c058e7618e0671fc5824b0"><td class="memItemLeft"><a id="abed3467049c058e7618e0671fc5824b0" name="abed3467049c058e7618e0671fc5824b0"></a>
 float&#160;</td><td class="memItemRight"><b>CB.Player.MessageTimer</b></td></tr>
 <tr class="memitem:a19578723e7ceddbd744e65714f1c2c29" id="r_a19578723e7ceddbd744e65714f1c2c29"><td class="memItemLeft"><a id="a19578723e7ceddbd744e65714f1c2c29" name="a19578723e7ceddbd744e65714f1c2c29"></a>
