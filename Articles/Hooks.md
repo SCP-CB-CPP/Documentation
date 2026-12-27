@@ -72,7 +72,10 @@ Called before the player character would be killed. The player is not killed whe
 
 Called when a console command is being executed by the player. Used to implement custom console commands or modify the behavior of existing ones.
 
-## bool Hook_LoadEntities()
+> [!NOTE]
+> `cmd` is the raw input string. The callee is responsible for splitting the arguments and handling the casing.
+
+## void Hook_LoadEntities()
 
 Called when the game transitions from the main menu to loading a save. Can be both an existing or new save. Can be used to load static resources like textures, entities and brushes that are needed in-game.
 
@@ -137,7 +140,7 @@ Called before room overlaps are detected amd attempted to be resolved.
 
 Called before doors between rooms are instantiated.
 
-## bool Hook_MapConnectAdjacentRooms()
+## bool Hook_MapConnectAdjacentRooms(@ref CB::Room)
 
 Called before adjacent rooms are connected to each other and the doors that connect them via @ref Room::Adjacent and @ref Room::AdjacentDoor.
 
