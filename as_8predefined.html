@@ -128,6 +128,7 @@ Classes</h2></td></tr>
 <tr class="memitem:B3D_2EListener" id="r_B3D_2EListener"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classB3D_1_1Listener.html">B3D.Listener</a></td></tr>
 <tr class="memitem:B3D_2ETimer" id="r_B3D_2ETimer"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classB3D_1_1Timer.html">B3D.Timer</a></td></tr>
 <tr class="memitem:CB_2ELoadingScreen" id="r_CB_2ELoadingScreen"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classCB_1_1LoadingScreen.html">CB.LoadingScreen</a></td></tr>
+<tr class="memitem:CB_2EIniParser" id="r_CB_2EIniParser"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classCB_1_1IniParser.html">CB.IniParser</a></td></tr>
 <tr class="memitem:CB_2ESound" id="r_CB_2ESound"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classCB_1_1Sound.html">CB.Sound</a></td></tr>
 <tr class="memitem:CB_2EStream" id="r_CB_2EStream"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classCB_1_1Stream.html">CB.Stream</a></td></tr>
 <tr class="memitem:CB_2EParticleEmitter" id="r_CB_2EParticleEmitter"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classCB_1_1ParticleEmitter.html">CB.ParticleEmitter</a></td></tr>
@@ -137,7 +138,9 @@ Classes</h2></td></tr>
 <tr class="memitem:CB_2EParticles_2EInternal_2EParticle" id="r_CB_2EParticles_2EInternal_2EParticle"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classCB_1_1Particles_1_1Internal_1_1Particle.html">CB.Particles.Internal.Particle</a></td></tr>
 <tr class="memitem:CB_2EWaypoint" id="r_CB_2EWaypoint"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classCB_1_1Waypoint.html">CB.Waypoint</a></td></tr>
 <tr class="memitem:CB_2EForest" id="r_CB_2EForest"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classCB_1_1Forest.html">CB.Forest</a></td></tr>
+<tr class="memitem:CB_2EFootsteps" id="r_CB_2EFootsteps"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classCB_1_1Footsteps.html">CB.Footsteps</a></td></tr>
 <tr class="memitem:CB_2ENPC" id="r_CB_2ENPC"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classCB_1_1NPC.html">CB.NPC</a></td></tr>
+<tr class="memitem:CB_2EMaterial" id="r_CB_2EMaterial"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classCB_1_1Material.html">CB.Material</a></td></tr>
 <tr class="memitem:CB_2ERoom" id="r_CB_2ERoom"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classCB_1_1Room.html">CB.Room</a></td></tr>
 <tr class="memitem:CB_2EDoor" id="r_CB_2EDoor"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classCB_1_1Door.html">CB.Door</a></td></tr>
 <tr class="memitem:CB_2ETempTriggerbox" id="r_CB_2ETempTriggerbox"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="classCB_1_1TempTriggerbox.html">CB.TempTriggerbox</a></td></tr>
@@ -202,6 +205,10 @@ Enumerations</h2></td></tr>
 , <b>Invalid</b>
 <br />
  }</td></tr>
+<tr class="memitem:a02c79043a149410a670aee4acf100e70" id="r_a02c79043a149410a670aee4acf100e70"><td class="memItemLeft"><a id="a02c79043a149410a670aee4acf100e70" name="a02c79043a149410a670aee4acf100e70"></a>enum &#160;</td><td class="memItemRight"><b>TokenType</b> { <b>Regular</b>
+, <b>Caption</b>
+, <b>Dubbed</b>
+ }</td></tr>
 <tr class="memitem:ad274b3654b9c36b3114f5b64acd27c2c" id="r_ad274b3654b9c36b3114f5b64acd27c2c"><td class="memItemLeft"><a id="ad274b3654b9c36b3114f5b64acd27c2c" name="ad274b3654b9c36b3114f5b64acd27c2c"></a>enum &#160;</td><td class="memItemRight"><b>Setting</b> { <br />
 &#160;&#160;<b>Rough</b>
 , <b>Coarse</b>
@@ -238,8 +245,6 @@ Functions</h2></td></tr>
 <a class="el" href="classstring.html">string</a>&#160;</td><td class="memItemRight"><b>ToString</b> (uint64 u)</td></tr>
 <tr class="memitem:a43854267c0cdac877c3a1f5d769d24b6" id="r_a43854267c0cdac877c3a1f5d769d24b6"><td class="memItemLeft"><a id="a43854267c0cdac877c3a1f5d769d24b6" name="a43854267c0cdac877c3a1f5d769d24b6"></a>
 void&#160;</td><td class="memItemRight"><b>B3D.DebugLogRuntimeStats</b> ()</td></tr>
-<tr class="memitem:a27dffc720754c8c371aa92adb5dd93ef" id="r_a27dffc720754c8c371aa92adb5dd93ef"><td class="memItemLeft"><a id="a27dffc720754c8c371aa92adb5dd93ef" name="a27dffc720754c8c371aa92adb5dd93ef"></a>
-<a class="el" href="classB3D_1_1Channel.html">Channel</a>&#160;</td><td class="memItemRight"><b>B3D.PlayMusic</b> (<a class="el" href="classstring.html">string</a> midifile, int mode=0)</td></tr>
 <tr class="memitem:a0d6587a05ede8091363217f1c6f43e46" id="r_a0d6587a05ede8091363217f1c6f43e46"><td class="memItemLeft"><a id="a0d6587a05ede8091363217f1c6f43e46" name="a0d6587a05ede8091363217f1c6f43e46"></a>
 <a class="el" href="classB3D_1_1Bank.html">B3D::Bank</a>&#160;</td><td class="memItemRight"><b>B3D.Bank.Create</b> (int size=0)</td></tr>
 <tr class="memitem:a65cc049c9c95e32bdca692cad09a6627" id="r_a65cc049c9c95e32bdca692cad09a6627"><td class="memItemLeft"><a id="a65cc049c9c95e32bdca692cad09a6627" name="a65cc049c9c95e32bdca692cad09a6627"></a>
@@ -708,10 +713,6 @@ void&#160;</td><td class="memItemRight"><b>B3D.Sleep</b> (int millisecs)</td></t
 int&#160;</td><td class="memItemRight"><b>B3D.MilliSecs</b> ()</td></tr>
 <tr class="memitem:a58690a3144a559963865cc7ad352e1bd" id="r_a58690a3144a559963865cc7ad352e1bd"><td class="memItemLeft"><a id="a58690a3144a559963865cc7ad352e1bd" name="a58690a3144a559963865cc7ad352e1bd"></a>
 <a class="el" href="classstring.html">string</a>&#160;</td><td class="memItemRight"><b>B3D.CommandLine</b> ()</td></tr>
-<tr class="memitem:a3e70395df7670a8aa1de4f7e027ecadf" id="r_a3e70395df7670a8aa1de4f7e027ecadf"><td class="memItemLeft"><a id="a3e70395df7670a8aa1de4f7e027ecadf" name="a3e70395df7670a8aa1de4f7e027ecadf"></a>
-<a class="el" href="classstring.html">string</a>&#160;</td><td class="memItemRight"><b>B3D.SystemProperty</b> (<a class="el" href="classstring.html">string</a> property)</td></tr>
-<tr class="memitem:abd70bd4387057264b2c73a4ac0af7659" id="r_abd70bd4387057264b2c73a4ac0af7659"><td class="memItemLeft"><a id="abd70bd4387057264b2c73a4ac0af7659" name="abd70bd4387057264b2c73a4ac0af7659"></a>
-<a class="el" href="classstring.html">string</a>&#160;</td><td class="memItemRight"><b>B3D.GetEnv</b> (<a class="el" href="classstring.html">string</a> envVar)</td></tr>
 <tr class="memitem:ac1c106a95e59f32bfc3d03e8148801d3" id="r_ac1c106a95e59f32bfc3d03e8148801d3"><td class="memItemLeft"><a id="ac1c106a95e59f32bfc3d03e8148801d3" name="ac1c106a95e59f32bfc3d03e8148801d3"></a>
 void&#160;</td><td class="memItemRight"><b>B3D.DisableClose</b> ()</td></tr>
 <tr class="memitem:a7c10b26bbe2b2e3bfaffaa01bed637b6" id="r_a7c10b26bbe2b2e3bfaffaa01bed637b6"><td class="memItemLeft"><a id="a7c10b26bbe2b2e3bfaffaa01bed637b6" name="a7c10b26bbe2b2e3bfaffaa01bed637b6"></a>
@@ -720,14 +721,14 @@ void&#160;</td><td class="memItemRight"><b>B3D.DisableClose</b> ()</td></tr>
 <a class="el" href="classstring.html">string</a>&#160;</td><td class="memItemRight"><b>B3D.GetLocaleInfo</b> ()</td></tr>
 <tr class="memitem:a49803795112b3a9361639e5c2715d86f" id="r_a49803795112b3a9361639e5c2715d86f"><td class="memItemLeft"><a id="a49803795112b3a9361639e5c2715d86f" name="a49803795112b3a9361639e5c2715d86f"></a>
 <a class="el" href="classB3D_1_1Timer.html">B3D::Timer</a>&#160;</td><td class="memItemRight"><b>B3D.Timer.Create</b> (int hertz)</td></tr>
-<tr class="memitem:a6dead93e1351ab923888b55a34b98807" id="r_a6dead93e1351ab923888b55a34b98807"><td class="memItemLeft"><a id="a6dead93e1351ab923888b55a34b98807" name="a6dead93e1351ab923888b55a34b98807"></a>
-<a class="el" href="classstring.html">string</a>&#160;</td><td class="memItemRight"><b>B3D.get_ClipboardContents</b> () property</td></tr>
 <tr class="memitem:a1839a81eda735ebc591e021d846ef82f" id="r_a1839a81eda735ebc591e021d846ef82f"><td class="memItemLeft"><a id="a1839a81eda735ebc591e021d846ef82f" name="a1839a81eda735ebc591e021d846ef82f"></a>
 void&#160;</td><td class="memItemRight"><b>B3D.set_ClipboardContents</b> (<a class="el" href="classstring.html">string</a> contents) property</td></tr>
 <tr class="memitem:a4ed695358f3fa4c0f3c4bdee2216e88f" id="r_a4ed695358f3fa4c0f3c4bdee2216e88f"><td class="memItemLeft"><a id="a4ed695358f3fa4c0f3c4bdee2216e88f" name="a4ed695358f3fa4c0f3c4bdee2216e88f"></a>
 void&#160;</td><td class="memItemRight"><b>B3D.MessageBox</b> (<a class="el" href="classstring.html">string</a> title, <a class="el" href="classstring.html">string</a> text)</td></tr>
 <tr class="memitem:a5740727eb0ab949cfe7b86e304e201ad" id="r_a5740727eb0ab949cfe7b86e304e201ad"><td class="memItemLeft"><a id="a5740727eb0ab949cfe7b86e304e201ad" name="a5740727eb0ab949cfe7b86e304e201ad"></a>
 void&#160;</td><td class="memItemRight"><b>B3D.DebugLog</b> (<a class="el" href="classstring.html">string</a> text)</td></tr>
+<tr class="memitem:abddd4bf35d2db799da0236a151438cc9" id="r_abddd4bf35d2db799da0236a151438cc9"><td class="memItemLeft"><a id="abddd4bf35d2db799da0236a151438cc9" name="abddd4bf35d2db799da0236a151438cc9"></a>
+void&#160;</td><td class="memItemRight"><b>B3D.DebugLog2</b> (<a class="el" href="classstring.html">string</a>)</td></tr>
 <tr class="memitem:a883da1adc3d7267ec7e57f9ae570d1af" id="r_a883da1adc3d7267ec7e57f9ae570d1af"><td class="memItemLeft"><a id="a883da1adc3d7267ec7e57f9ae570d1af" name="a883da1adc3d7267ec7e57f9ae570d1af"></a>
 <a class="el" href="classstring.html">string</a>&#160;</td><td class="memItemRight"><b>B3D.CurrentDate</b> ()</td></tr>
 <tr class="memitem:a2794fd7f5f77477e97f56982bc22397e" id="r_a2794fd7f5f77477e97f56982bc22397e"><td class="memItemLeft"><a id="a2794fd7f5f77477e97f56982bc22397e" name="a2794fd7f5f77477e97f56982bc22397e"></a>
@@ -762,10 +763,10 @@ void&#160;</td><td class="memItemRight"><b>CB.Menu.StartNewGame</b> ()</td></tr>
 <a class="el" href="classCB_1_1LoadingScreen.html">CB::LoadingScreen</a>&#160;</td><td class="memItemRight"><b>CB.LoadingScreen.get_First</b> () property</td></tr>
 <tr class="memitem:ad5e2e2ae0dc6598423c974eb93533812" id="r_ad5e2e2ae0dc6598423c974eb93533812"><td class="memItemLeft"><a id="ad5e2e2ae0dc6598423c974eb93533812" name="ad5e2e2ae0dc6598423c974eb93533812"></a>
 <a class="el" href="classCB_1_1LoadingScreen.html">CB::LoadingScreen</a>&#160;</td><td class="memItemRight"><b>CB.LoadingScreen.get_Last</b> () property</td></tr>
-<tr class="memitem:a13391c5d82b37104f5b96a101602a464" id="r_a13391c5d82b37104f5b96a101602a464"><td class="memItemLeft"><a id="a13391c5d82b37104f5b96a101602a464" name="a13391c5d82b37104f5b96a101602a464"></a>
-void&#160;</td><td class="memItemRight"><b>CB.LoadingScreen.Initialize</b> ()</td></tr>
-<tr class="memitem:a8f8403dde0b0ac5051fc8df0a106a2d1" id="r_a8f8403dde0b0ac5051fc8df0a106a2d1"><td class="memItemLeft"><a id="a8f8403dde0b0ac5051fc8df0a106a2d1" name="a8f8403dde0b0ac5051fc8df0a106a2d1"></a>
-void&#160;</td><td class="memItemRight"><b>CB.LoadingScreen.LoadFromFile</b> (<a class="el" href="classstring.html">string</a> file)</td></tr>
+<tr class="memitem:a2403ddf38e87386e79f3e362704d62d1" id="r_a2403ddf38e87386e79f3e362704d62d1"><td class="memItemLeft"><a id="a2403ddf38e87386e79f3e362704d62d1" name="a2403ddf38e87386e79f3e362704d62d1"></a>
+void&#160;</td><td class="memItemRight"><b>CB.LoadingScreen.Initialize</b> (<a class="el" href="classstring.html">string</a> file)</td></tr>
+<tr class="memitem:a970dcac6493183c25c95e3584bbfa288" id="r_a970dcac6493183c25c95e3584bbfa288"><td class="memItemLeft"><a id="a970dcac6493183c25c95e3584bbfa288" name="a970dcac6493183c25c95e3584bbfa288"></a>
+void&#160;</td><td class="memItemRight"><b>CB.LoadingScreen.Free</b> ()</td></tr>
 <tr class="memitem:a3a5672332c13045d2e19e69af2d32e4f" id="r_a3a5672332c13045d2e19e69af2d32e4f"><td class="memItemLeft"><a id="a3a5672332c13045d2e19e69af2d32e4f" name="a3a5672332c13045d2e19e69af2d32e4f"></a>
 void&#160;</td><td class="memItemRight"><b>CB.LoadingScreen.Draw</b> (int percent, bool shortLoading=false)</td></tr>
 <tr class="memitem:a74e3ac8fb98f6ffef5287072f4184840" id="r_a74e3ac8fb98f6ffef5287072f4184840"><td class="memItemLeft"><a id="a74e3ac8fb98f6ffef5287072f4184840" name="a74e3ac8fb98f6ffef5287072f4184840"></a>
@@ -810,6 +811,14 @@ bool&#160;</td><td class="memItemRight"><b>CB.Options.PutINIValue</b> (<a class=
 <a class="el" href="classB3D_1_1Font.html">B3D::Font</a>&#160;</td><td class="memItemRight"><b>CB.LoadFont</b> (<a class="el" href="classstring.html">string</a> file, int height, bool bold=false, bool italic=false)</td></tr>
 <tr class="memitem:aa5bba1c31fbafbc0a3061a4c66fc1205" id="r_aa5bba1c31fbafbc0a3061a4c66fc1205"><td class="memItemLeft"><a id="aa5bba1c31fbafbc0a3061a4c66fc1205" name="aa5bba1c31fbafbc0a3061a4c66fc1205"></a>
 <a class="el" href="classB3D_1_1Effect.html">B3D::Effect</a>&#160;</td><td class="memItemRight"><b>CB.LoadEffect</b> (<a class="el" href="classstring.html">string</a> file)</td></tr>
+<tr class="memitem:af0840794d0103703b9c55192d82e89db" id="r_af0840794d0103703b9c55192d82e89db"><td class="memItemLeft"><a id="af0840794d0103703b9c55192d82e89db" name="af0840794d0103703b9c55192d82e89db"></a>
+<a class="el" href="classB3D_1_1Mesh.html">B3D::Mesh</a>&#160;</td><td class="memItemRight"><b>CB.LoadTerrain</b> (<a class="el" href="classB3D_1_1Texture.html">B3D::Texture</a>@ heightMap, float yScale, <a class="el" href="classB3D_1_1Texture.html">B3D::Texture</a>@ blendTexture1, <a class="el" href="classB3D_1_1Texture.html">B3D::Texture</a>@ blendTexture2, <a class="el" href="classB3D_1_1Texture.html">B3D::Texture</a>@ blendMask, int maskOffset=5, float textureScale=4.0, float maskZoom=2.0)</td></tr>
+<tr class="memitem:a41f39d34696b9b114d7130b606385ae7" id="r_a41f39d34696b9b114d7130b606385ae7"><td class="memItemLeft"><a id="a41f39d34696b9b114d7130b606385ae7" name="a41f39d34696b9b114d7130b606385ae7"></a>
+<a class="el" href="classCB_1_1IniParser.html">CB::IniParser</a>&#160;</td><td class="memItemRight"><b>CB.IniParser.get_First</b> () property</td></tr>
+<tr class="memitem:af475bff38ff616c6e845955763ac87fe" id="r_af475bff38ff616c6e845955763ac87fe"><td class="memItemLeft"><a id="af475bff38ff616c6e845955763ac87fe" name="af475bff38ff616c6e845955763ac87fe"></a>
+<a class="el" href="classCB_1_1IniParser.html">CB::IniParser</a>&#160;</td><td class="memItemRight"><b>CB.IniParser.get_Last</b> () property</td></tr>
+<tr class="memitem:a3f153aa226b8bad00bc5043f0e112aef" id="r_a3f153aa226b8bad00bc5043f0e112aef"><td class="memItemLeft"><a id="a3f153aa226b8bad00bc5043f0e112aef" name="a3f153aa226b8bad00bc5043f0e112aef"></a>
+<a class="el" href="classCB_1_1IniParser.html">CB::IniParser</a>&#160;</td><td class="memItemRight"><b>CB.IniParser.Begin</b> (<a class="el" href="classstring.html">string</a> file, bool appendEmptySection=true, ModMode modMode=ModMode::Traverse)</td></tr>
 <tr class="memitem:aa35469a4ba15b5b8961f13af5974456c" id="r_aa35469a4ba15b5b8961f13af5974456c"><td class="memItemLeft"><a id="aa35469a4ba15b5b8961f13af5974456c" name="aa35469a4ba15b5b8961f13af5974456c"></a>
 <a class="el" href="classCB_1_1Sound.html">CB::Sound</a>&#160;</td><td class="memItemRight"><b>CB.Sound.Load</b> (<a class="el" href="classstring.html">string</a> file)</td></tr>
 <tr class="memitem:a8b2948c69641f313dfeae124414b76c4" id="r_a8b2948c69641f313dfeae124414b76c4"><td class="memItemLeft"><a id="a8b2948c69641f313dfeae124414b76c4" name="a8b2948c69641f313dfeae124414b76c4"></a>
@@ -861,6 +870,18 @@ void&#160;</td><td class="memItemRight"><b>CB.Particles.FreeAll</b> ()</td></tr>
 <a class="el" href="classCB_1_1Forest.html">CB::Forest</a>&#160;</td><td class="memItemRight"><b>CB.Forest.get_First</b> () property</td></tr>
 <tr class="memitem:a0e0d80f68a728d0890cba1dc41fa0a23" id="r_a0e0d80f68a728d0890cba1dc41fa0a23"><td class="memItemLeft"><a id="a0e0d80f68a728d0890cba1dc41fa0a23" name="a0e0d80f68a728d0890cba1dc41fa0a23"></a>
 <a class="el" href="classCB_1_1Forest.html">CB::Forest</a>&#160;</td><td class="memItemRight"><b>CB.Forest.get_Last</b> () property</td></tr>
+<tr class="memitem:a13e8d914c7c62799c5b369ecb07a9d14" id="r_a13e8d914c7c62799c5b369ecb07a9d14"><td class="memItemLeft"><a id="a13e8d914c7c62799c5b369ecb07a9d14" name="a13e8d914c7c62799c5b369ecb07a9d14"></a>
+<a class="el" href="classCB_1_1Footsteps.html">CB::Footsteps</a>&#160;</td><td class="memItemRight"><b>CB.Footsteps.get_First</b> () property</td></tr>
+<tr class="memitem:a7521e82fdac727d12a24c702aadd8169" id="r_a7521e82fdac727d12a24c702aadd8169"><td class="memItemLeft"><a id="a7521e82fdac727d12a24c702aadd8169" name="a7521e82fdac727d12a24c702aadd8169"></a>
+<a class="el" href="classCB_1_1Footsteps.html">CB::Footsteps</a>&#160;</td><td class="memItemRight"><b>CB.Footsteps.get_Last</b> () property</td></tr>
+<tr class="memitem:a9a533997af2d8b05bba4046e2fd33c67" id="r_a9a533997af2d8b05bba4046e2fd33c67"><td class="memItemLeft"><a id="a9a533997af2d8b05bba4046e2fd33c67" name="a9a533997af2d8b05bba4046e2fd33c67"></a>
+<a class="el" href="classCB_1_1Footsteps.html">CB::Footsteps</a>&#160;</td><td class="memItemRight"><b>CB.Footsteps.Find</b> (<a class="el" href="classstring.html">string</a> name)</td></tr>
+<tr class="memitem:af5839fa87e474f2c6811e116ea6042e8" id="r_af5839fa87e474f2c6811e116ea6042e8"><td class="memItemLeft"><a id="af5839fa87e474f2c6811e116ea6042e8" name="af5839fa87e474f2c6811e116ea6042e8"></a>
+void&#160;</td><td class="memItemRight"><b>CB.Footsteps.Initialize</b> (<a class="el" href="classstring.html">string</a> file)</td></tr>
+<tr class="memitem:a6833064b82383d0a69e92e6ec36752ae" id="r_a6833064b82383d0a69e92e6ec36752ae"><td class="memItemLeft"><a id="a6833064b82383d0a69e92e6ec36752ae" name="a6833064b82383d0a69e92e6ec36752ae"></a>
+void&#160;</td><td class="memItemRight"><b>CB.Footsteps.Free</b> ()</td></tr>
+<tr class="memitem:a83a0acd56656f9d9b8118dbdbb2d4621" id="r_a83a0acd56656f9d9b8118dbdbb2d4621"><td class="memItemLeft"><a id="a83a0acd56656f9d9b8118dbdbb2d4621" name="a83a0acd56656f9d9b8118dbdbb2d4621"></a>
+void&#160;</td><td class="memItemRight"><b>CB.Footsteps.PlayForPlayer</b> (float sprint, float crouch)</td></tr>
 <tr class="memitem:a9c61ec656c969b9f0dcaf4c5fde0a416" id="r_a9c61ec656c969b9f0dcaf4c5fde0a416"><td class="memItemLeft"><a id="a9c61ec656c969b9f0dcaf4c5fde0a416" name="a9c61ec656c969b9f0dcaf4c5fde0a416"></a>
 <a class="el" href="classCB_1_1NPC.html">CB::NPC</a>&#160;</td><td class="memItemRight"><b>CB.NPC.get_First</b> () property</td></tr>
 <tr class="memitem:a4a421afdd55688c36c898e112440cce0" id="r_a4a421afdd55688c36c898e112440cce0"><td class="memItemLeft"><a id="a4a421afdd55688c36c898e112440cce0" name="a4a421afdd55688c36c898e112440cce0"></a>
@@ -879,6 +900,24 @@ void&#160;</td><td class="memItemRight"><b>CB.NPC.ManipulateBones</b> ()</td></t
 <a class="el" href="classstring.html">string</a>&#160;</td><td class="memItemRight"><b>CB.NPC.GetBoneManipulationValue</b> (<a class="el" href="classstring.html">string</a> npcName, <a class="el" href="classstring.html">string</a> boneName, <a class="el" href="classstring.html">string</a> section, int valueType=0)</td></tr>
 <tr class="memitem:a943419f3278555501b609b6c1bd65b59" id="r_a943419f3278555501b609b6c1bd65b59"><td class="memItemLeft"><a id="a943419f3278555501b609b6c1bd65b59" name="a943419f3278555501b609b6c1bd65b59"></a>
 float&#160;</td><td class="memItemRight"><b>CB.NPC.ChangeAngleValueForCorrectBoneAssignment</b> (float value)</td></tr>
+<tr class="memitem:a457afb5b64eb9a459b7e476265279ae7" id="r_a457afb5b64eb9a459b7e476265279ae7"><td class="memItemLeft"><a id="a457afb5b64eb9a459b7e476265279ae7" name="a457afb5b64eb9a459b7e476265279ae7"></a>
+<a class="el" href="classCB_1_1Material.html">CB::Material</a>&#160;</td><td class="memItemRight"><b>CB.Material.get_First</b> () property</td></tr>
+<tr class="memitem:ad1bff53bb25e3f55feda72e88fe861c1" id="r_ad1bff53bb25e3f55feda72e88fe861c1"><td class="memItemLeft"><a id="ad1bff53bb25e3f55feda72e88fe861c1" name="ad1bff53bb25e3f55feda72e88fe861c1"></a>
+<a class="el" href="classCB_1_1Material.html">CB::Material</a>&#160;</td><td class="memItemRight"><b>CB.Material.get_Last</b> () property</td></tr>
+<tr class="memitem:a317cb43ac92761e5e945a1c35418c826" id="r_a317cb43ac92761e5e945a1c35418c826"><td class="memItemLeft"><a id="a317cb43ac92761e5e945a1c35418c826" name="a317cb43ac92761e5e945a1c35418c826"></a>
+void&#160;</td><td class="memItemRight"><b>CB.Material.Initialize</b> (<a class="el" href="classstring.html">string</a> file)</td></tr>
+<tr class="memitem:ac247083cbada07ef1900f0c707c5f06c" id="r_ac247083cbada07ef1900f0c707c5f06c"><td class="memItemLeft"><a id="ac247083cbada07ef1900f0c707c5f06c" name="ac247083cbada07ef1900f0c707c5f06c"></a>
+<a class="el" href="classCB_1_1Material.html">CB::Material</a>&#160;</td><td class="memItemRight"><b>CB.Material.Cache.Find</b> (<a class="el" href="classstring.html">string</a> name)</td></tr>
+<tr class="memitem:acf4709242116d960ec9ac8b91fd2ca8f" id="r_acf4709242116d960ec9ac8b91fd2ca8f"><td class="memItemLeft"><a id="acf4709242116d960ec9ac8b91fd2ca8f" name="acf4709242116d960ec9ac8b91fd2ca8f"></a>
+<a class="el" href="classB3D_1_1Texture.html">B3D::Texture</a>&#160;</td><td class="memItemRight"><b>CB.Material.Cache.FindTexture</b> (<a class="el" href="classstring.html">string</a> name)</td></tr>
+<tr class="memitem:a97c52679d97ed5be9d182fabde8cd350" id="r_a97c52679d97ed5be9d182fabde8cd350"><td class="memItemLeft"><a id="a97c52679d97ed5be9d182fabde8cd350" name="a97c52679d97ed5be9d182fabde8cd350"></a>
+<a class="el" href="classB3D_1_1Texture.html">B3D::Texture</a>&#160;</td><td class="memItemRight"><b>CB.Material.Cache.FindBump</b> (<a class="el" href="classstring.html">string</a> name)</td></tr>
+<tr class="memitem:a2bd98f54a3305eb4e2c1ad2d769e5aca" id="r_a2bd98f54a3305eb4e2c1ad2d769e5aca"><td class="memItemLeft"><a id="a2bd98f54a3305eb4e2c1ad2d769e5aca" name="a2bd98f54a3305eb4e2c1ad2d769e5aca"></a>
+void&#160;</td><td class="memItemRight"><b>CB.Material.Cache.AddTexture</b> (<a class="el" href="classB3D_1_1Texture.html">B3D::Texture</a>@ texture, <a class="el" href="classstring.html">string</a> nameOverride=&quot;&quot;)</td></tr>
+<tr class="memitem:a8e32cf3a1611429b71c8c4ffa7a047f0" id="r_a8e32cf3a1611429b71c8c4ffa7a047f0"><td class="memItemLeft"><a id="a8e32cf3a1611429b71c8c4ffa7a047f0" name="a8e32cf3a1611429b71c8c4ffa7a047f0"></a>
+void&#160;</td><td class="memItemRight"><b>CB.Material.Cache.Clear</b> ()</td></tr>
+<tr class="memitem:a555ff6a108262419daef57665997e9cb" id="r_a555ff6a108262419daef57665997e9cb"><td class="memItemLeft"><a id="a555ff6a108262419daef57665997e9cb" name="a555ff6a108262419daef57665997e9cb"></a>
+void&#160;</td><td class="memItemRight"><b>CB.Material.Cache.Free</b> ()</td></tr>
 <tr class="memitem:a561d3d7a6b18499a82ec54f227db6f5f" id="r_a561d3d7a6b18499a82ec54f227db6f5f"><td class="memItemLeft"><a id="a561d3d7a6b18499a82ec54f227db6f5f" name="a561d3d7a6b18499a82ec54f227db6f5f"></a>
 <a class="el" href="classCB_1_1Room.html">CB::Room</a>&#160;</td><td class="memItemRight"><b>CB.Room.get_First</b> () property</td></tr>
 <tr class="memitem:a63b0815aaf269b7446a4e3181317cc48" id="r_a63b0815aaf269b7446a4e3181317cc48"><td class="memItemLeft"><a id="a63b0815aaf269b7446a4e3181317cc48" name="a63b0815aaf269b7446a4e3181317cc48"></a>
@@ -915,6 +954,12 @@ bool&#160;</td><td class="memItemRight"><b>CB.Door.HasScannerMessage</b> ()</td>
 <a class="el" href="classCB_1_1RoomTemplate.html">CB::RoomTemplate</a>&#160;</td><td class="memItemRight"><b>CB.RoomTemplate.get_First</b> () property</td></tr>
 <tr class="memitem:a97d473644f340e8cbd0e8ce3582743aa" id="r_a97d473644f340e8cbd0e8ce3582743aa"><td class="memItemLeft"><a id="a97d473644f340e8cbd0e8ce3582743aa" name="a97d473644f340e8cbd0e8ce3582743aa"></a>
 <a class="el" href="classCB_1_1RoomTemplate.html">CB::RoomTemplate</a>&#160;</td><td class="memItemRight"><b>CB.RoomTemplate.get_Last</b> () property</td></tr>
+<tr class="memitem:a0ff000daa20e79dde91a44e90fc65bc9" id="r_a0ff000daa20e79dde91a44e90fc65bc9"><td class="memItemLeft"><a id="a0ff000daa20e79dde91a44e90fc65bc9" name="a0ff000daa20e79dde91a44e90fc65bc9"></a>
+void&#160;</td><td class="memItemRight"><b>CB.RoomTemplate.Initialize</b> (<a class="el" href="classstring.html">string</a> file)</td></tr>
+<tr class="memitem:ac4710ea5eee02ba27416edbb2c0f71f8" id="r_ac4710ea5eee02ba27416edbb2c0f71f8"><td class="memItemLeft"><a id="ac4710ea5eee02ba27416edbb2c0f71f8" name="ac4710ea5eee02ba27416edbb2c0f71f8"></a>
+void&#160;</td><td class="memItemRight"><b>CB.RoomTemplate.ResetAll</b> ()</td></tr>
+<tr class="memitem:ad2debdfb4c895651b7e47c0d95d49a97" id="r_ad2debdfb4c895651b7e47c0d95d49a97"><td class="memItemLeft"><a id="ad2debdfb4c895651b7e47c0d95d49a97" name="ad2debdfb4c895651b7e47c0d95d49a97"></a>
+void&#160;</td><td class="memItemRight"><b>CB.RoomTemplate.Free</b> ()</td></tr>
 <tr class="memitem:abe1f38b7176f7d38be4f3a78b881632b" id="r_abe1f38b7176f7d38be4f3a78b881632b"><td class="memItemLeft"><a id="abe1f38b7176f7d38be4f3a78b881632b" name="abe1f38b7176f7d38be4f3a78b881632b"></a>
 <a class="el" href="classCB_1_1TempWaypoint.html">CB::TempWaypoint</a>&#160;</td><td class="memItemRight"><b>CB.TempWaypoint.get_First</b> () property</td></tr>
 <tr class="memitem:a13c112d0d681fbb8041d564febfb64ae" id="r_a13c112d0d681fbb8041d564febfb64ae"><td class="memItemLeft"><a id="a13c112d0d681fbb8041d564febfb64ae" name="a13c112d0d681fbb8041d564febfb64ae"></a>
@@ -975,10 +1020,10 @@ void&#160;</td><td class="memItemRight"><b>CB.Map.SetupTriggerBoxes</b> (<a clas
 <a class="el" href="classCB_1_1BodyRegion.html">CB::BodyRegion</a>&#160;</td><td class="memItemRight"><b>CB.BodyRegion.get_First</b> () property</td></tr>
 <tr class="memitem:a491b23b629057c29e9f7b1af240fdf55" id="r_a491b23b629057c29e9f7b1af240fdf55"><td class="memItemLeft"><a id="a491b23b629057c29e9f7b1af240fdf55" name="a491b23b629057c29e9f7b1af240fdf55"></a>
 <a class="el" href="classCB_1_1BodyRegion.html">CB::BodyRegion</a>&#160;</td><td class="memItemRight"><b>CB.BodyRegion.get_Last</b> () property</td></tr>
-<tr class="memitem:a20a2f10f9dbb05bcebb810ade7c48dbe" id="r_a20a2f10f9dbb05bcebb810ade7c48dbe"><td class="memItemLeft"><a id="a20a2f10f9dbb05bcebb810ade7c48dbe" name="a20a2f10f9dbb05bcebb810ade7c48dbe"></a>
-void&#160;</td><td class="memItemRight"><b>CB.BodyRegion.InitializeFromFile</b> (<a class="el" href="classstring.html">string</a> file)</td></tr>
-<tr class="memitem:a592671581ea352f70afcbbb6da009d89" id="r_a592671581ea352f70afcbbb6da009d89"><td class="memItemLeft"><a id="a592671581ea352f70afcbbb6da009d89" name="a592671581ea352f70afcbbb6da009d89"></a>
-void&#160;</td><td class="memItemRight"><b>CB.BodyRegion.Initialize</b> ()</td></tr>
+<tr class="memitem:a4283e54ccbba36177c4c9c3228dd9ae1" id="r_a4283e54ccbba36177c4c9c3228dd9ae1"><td class="memItemLeft"><a id="a4283e54ccbba36177c4c9c3228dd9ae1" name="a4283e54ccbba36177c4c9c3228dd9ae1"></a>
+void&#160;</td><td class="memItemRight"><b>CB.BodyRegion.Initialize</b> (<a class="el" href="classstring.html">string</a> file)</td></tr>
+<tr class="memitem:a93348f1b3a4d077646013b84ccac4cb6" id="r_a93348f1b3a4d077646013b84ccac4cb6"><td class="memItemLeft"><a id="a93348f1b3a4d077646013b84ccac4cb6" name="a93348f1b3a4d077646013b84ccac4cb6"></a>
+void&#160;</td><td class="memItemRight"><b>CB.BodyRegion.Free</b> ()</td></tr>
 <tr class="memitem:ac7363bfa0ae35f9e0c746e0622669f17" id="r_ac7363bfa0ae35f9e0c746e0622669f17"><td class="memItemLeft"><a id="ac7363bfa0ae35f9e0c746e0622669f17" name="ac7363bfa0ae35f9e0c746e0622669f17"></a>
 <a class="el" href="classCB_1_1BodyRegion.html">CB::BodyRegion</a>&#160;</td><td class="memItemRight"><b>CB.BodyRegion.Find</b> (<a class="el" href="classstring.html">string</a> name)</td></tr>
 <tr class="memitem:a72ef283afc339671dd63b9a543c8136e" id="r_a72ef283afc339671dd63b9a543c8136e"><td class="memItemLeft"><a id="a72ef283afc339671dd63b9a543c8136e" name="a72ef283afc339671dd63b9a543c8136e"></a>
@@ -987,10 +1032,8 @@ void&#160;</td><td class="memItemRight"><b>CB.BodyRegion.Initialize</b> ()</td><
 <a class="el" href="classCB_1_1ItemTemplate.html">CB::ItemTemplate</a>&#160;</td><td class="memItemRight"><b>CB.ItemTemplate.get_Last</b> () property</td></tr>
 <tr class="memitem:a291ad6d620f1425222643e37499fe062" id="r_a291ad6d620f1425222643e37499fe062"><td class="memItemLeft"><a id="a291ad6d620f1425222643e37499fe062" name="a291ad6d620f1425222643e37499fe062"></a>
 <a class="el" href="classCB_1_1ItemTemplate.html">CB::ItemTemplate</a>&#160;</td><td class="memItemRight"><b>CB.ItemTemplate.Create</b> (<a class="el" href="classstring.html">string</a> name, <a class="el" href="classstring.html">string</a> group, <a class="el" href="classstring.html">string</a> displayName, <a class="el" href="classstring.html">string</a> modelPath, <a class="el" href="classstring.html">string</a> invImgPath, <a class="el" href="classstring.html">string</a> imgPath, float scale, <a class="el" href="classstring.html">string</a> textureOverridePath=&quot;&quot;, <a class="el" href="classstring.html">string</a> invImg2Path=&quot;&quot;, bool animated=false, int textureFlags=9)</td></tr>
-<tr class="memitem:a9ab3ae4e2fd0f01ed9502723a01769a0" id="r_a9ab3ae4e2fd0f01ed9502723a01769a0"><td class="memItemLeft"><a id="a9ab3ae4e2fd0f01ed9502723a01769a0" name="a9ab3ae4e2fd0f01ed9502723a01769a0"></a>
-void&#160;</td><td class="memItemRight"><b>CB.ItemTemplate.InitializeFromFile</b> (<a class="el" href="classstring.html">string</a> file)</td></tr>
-<tr class="memitem:adf2b4825106922aee6b1754d28e855b9" id="r_adf2b4825106922aee6b1754d28e855b9"><td class="memItemLeft"><a id="adf2b4825106922aee6b1754d28e855b9" name="adf2b4825106922aee6b1754d28e855b9"></a>
-void&#160;</td><td class="memItemRight"><b>CB.ItemTemplate.Initialize</b> ()</td></tr>
+<tr class="memitem:aab0f8b22bbee6d7ebc30b6c0a3bcc398" id="r_aab0f8b22bbee6d7ebc30b6c0a3bcc398"><td class="memItemLeft"><a id="aab0f8b22bbee6d7ebc30b6c0a3bcc398" name="aab0f8b22bbee6d7ebc30b6c0a3bcc398"></a>
+void&#160;</td><td class="memItemRight"><b>CB.ItemTemplate.Initialize</b> (<a class="el" href="classstring.html">string</a> file)</td></tr>
 <tr class="memitem:a38d877e06f064470eb3924731d9a62b6" id="r_a38d877e06f064470eb3924731d9a62b6"><td class="memItemLeft"><a id="a38d877e06f064470eb3924731d9a62b6" name="a38d877e06f064470eb3924731d9a62b6"></a>
 <a class="el" href="classCB_1_1ItemTemplate.html">CB::ItemTemplate</a>&#160;</td><td class="memItemRight"><b>CB.ItemTemplate.Find</b> (<a class="el" href="classstring.html">string</a> name)</td></tr>
 <tr class="memitem:acb479e52d66eb5d4f6f992af9d40bb6d" id="r_acb479e52d66eb5d4f6f992af9d40bb6d"><td class="memItemLeft"><a id="acb479e52d66eb5d4f6f992af9d40bb6d" name="acb479e52d66eb5d4f6f992af9d40bb6d"></a>
@@ -1019,6 +1062,10 @@ bool&#160;</td><td class="memItemRight"><b>CB.Player.HasItemFromGroup</b> (<a cl
 void&#160;</td><td class="memItemRight"><b>CB.Player.MoveToPocketDimension</b> ()</td></tr>
 <tr class="memitem:a680f5063814b011dcce19e1577470bf0" id="r_a680f5063814b011dcce19e1577470bf0"><td class="memItemLeft"><a id="a680f5063814b011dcce19e1577470bf0" name="a680f5063814b011dcce19e1577470bf0"></a>
 bool&#160;</td><td class="memItemRight"><b>CB.Player.IsInReachableRoom</b> (bool is049ChamberReachable=false)</td></tr>
+<tr class="memitem:abe6f4c1c0d41cda322b0dc38c204d169" id="r_abe6f4c1c0d41cda322b0dc38c204d169"><td class="memItemLeft"><a id="abe6f4c1c0d41cda322b0dc38c204d169" name="abe6f4c1c0d41cda322b0dc38c204d169"></a>
+void&#160;</td><td class="memItemRight"><b>CB.Player.Kill</b> ()</td></tr>
+<tr class="memitem:a723d6edfa3ff4432b428ca09843d3328" id="r_a723d6edfa3ff4432b428ca09843d3328"><td class="memItemLeft"><a id="a723d6edfa3ff4432b428ca09843d3328" name="a723d6edfa3ff4432b428ca09843d3328"></a>
+void&#160;</td><td class="memItemRight"><b>CB.Player.KillFallingAwayFrom</b> (<a class="el" href="classB3D_1_1Entity.html">B3D::Entity</a>@)</td></tr>
 <tr class="memitem:a41ecb24367c24b916db11b766b852f39" id="r_a41ecb24367c24b916db11b766b852f39"><td class="memItemLeft"><a id="a41ecb24367c24b916db11b766b852f39" name="a41ecb24367c24b916db11b766b852f39"></a>
 <a class="el" href="classCB_1_1Difficulty.html">CB::Difficulty</a>&#160;</td><td class="memItemRight"><b>CB.Difficulty.get_First</b> () property</td></tr>
 <tr class="memitem:ad2443cf464d5bbf44115d48ce720f099" id="r_ad2443cf464d5bbf44115d48ce720f099"><td class="memItemLeft"><a id="ad2443cf464d5bbf44115d48ce720f099" name="ad2443cf464d5bbf44115d48ce720f099"></a>
@@ -1135,12 +1182,10 @@ void&#160;</td><td class="memItemRight"><b>CB.Subtitles.Update</b> (float factor
 void&#160;</td><td class="memItemRight"><b>CB.Subtitles.Draw</b> ()</td></tr>
 <tr class="memitem:aa63ab51a86e678ea40864af48f0f26b3" id="r_aa63ab51a86e678ea40864af48f0f26b3"><td class="memItemLeft"><a id="aa63ab51a86e678ea40864af48f0f26b3" name="aa63ab51a86e678ea40864af48f0f26b3"></a>
 void&#160;</td><td class="memItemRight"><b>CB.Subtitles.Render</b> ()</td></tr>
-<tr class="memitem:a14f71f393818774521af10a346a3abe9" id="r_a14f71f393818774521af10a346a3abe9"><td class="memItemLeft"><a id="a14f71f393818774521af10a346a3abe9" name="a14f71f393818774521af10a346a3abe9"></a>
-<a class="el" href="classstring.html">string</a>&#160;</td><td class="memItemRight"><b>CB.Subtitles.StripComments</b> (<a class="el" href="classstring.html">string</a> line)</td></tr>
 <tr class="memitem:a693c57d803a77b64a6e2afbc5a35fce0" id="r_a693c57d803a77b64a6e2afbc5a35fce0"><td class="memItemLeft"><a id="a693c57d803a77b64a6e2afbc5a35fce0" name="a693c57d803a77b64a6e2afbc5a35fce0"></a>
 void&#160;</td><td class="memItemRight"><b>CB.Subtitles.LoadVoices</b> (<a class="el" href="classstring.html">string</a> path)</td></tr>
-<tr class="memitem:ad8dbdfb529515ac6ef34f1836bac7553" id="r_ad8dbdfb529515ac6ef34f1836bac7553"><td class="memItemLeft"><a id="ad8dbdfb529515ac6ef34f1836bac7553" name="ad8dbdfb529515ac6ef34f1836bac7553"></a>
-void&#160;</td><td class="memItemRight"><b>CB.Subtitles.LoadTokens</b> (<a class="el" href="classstring.html">string</a> path, int tokenType)</td></tr>
+<tr class="memitem:ad593d3528df44a011b632015b04f1e2c" id="r_ad593d3528df44a011b632015b04f1e2c"><td class="memItemLeft"><a id="ad593d3528df44a011b632015b04f1e2c" name="ad593d3528df44a011b632015b04f1e2c"></a>
+void&#160;</td><td class="memItemRight"><b>CB.Subtitles.LoadTokens</b> (<a class="el" href="classstring.html">string</a> path, TokenType tokenType)</td></tr>
 <tr class="memitem:a30e77bcfc1dcd5d5fc3b6ac7ab4abeb6" id="r_a30e77bcfc1dcd5d5fc3b6ac7ab4abeb6"><td class="memItemLeft"><a id="a30e77bcfc1dcd5d5fc3b6ac7ab4abeb6" name="a30e77bcfc1dcd5d5fc3b6ac7ab4abeb6"></a>
 <a class="el" href="classCB_1_1SubtitleEntry.html">CB::SubtitleEntry</a>&#160;</td><td class="memItemRight"><b>CB.Subtitles.CreateEntry</b> (<a class="el" href="classstring.html">string</a> key, <a class="el" href="classstring.html">string</a> value, <a class="el" href="classCB_1_1SubtitleColor.html">CB::SubtitleColor</a>@ color, int tokenType, bool isCaptionDefault)</td></tr>
 <tr class="memitem:a9f965a0a2714a778730f815f78c81ba1" id="r_a9f965a0a2714a778730f815f78c81ba1"><td class="memItemLeft"><a id="a9f965a0a2714a778730f815f78c81ba1" name="a9f965a0a2714a778730f815f78c81ba1"></a>
@@ -1189,6 +1234,8 @@ void&#160;</td><td class="memItemRight"><b>CB.SCP294.UpdateEffects</b> ()</td></
 void&#160;</td><td class="memItemRight"><b>CB.SCP294.Use</b> ()</td></tr>
 <tr class="memitem:a52415fbdef1f0f0f41aac43de368ef63" id="r_a52415fbdef1f0f0f41aac43de368ef63"><td class="memItemLeft"><a id="a52415fbdef1f0f0f41aac43de368ef63" name="a52415fbdef1f0f0f41aac43de368ef63"></a>
 void&#160;</td><td class="memItemRight"><b>CB.SCP914.Use</b> (<a class="el" href="classCB_1_1Item.html">CB::Item</a>@ item, Setting setting, float x, float y, float z)</td></tr>
+<tr class="memitem:ad27241e3ed71fc2f255cfa927d34e9e6" id="r_ad27241e3ed71fc2f255cfa927d34e9e6"><td class="memItemLeft"><a id="ad27241e3ed71fc2f255cfa927d34e9e6" name="ad27241e3ed71fc2f255cfa927d34e9e6"></a>
+void&#160;</td><td class="memItemRight"><b>CB.SCP914.Use</b> (<a class="el" href="classCB_1_1NPC.html">CB::NPC</a>@ npc, Setting setting, float x, float y, float z)</td></tr>
 <tr class="memitem:a41c1fb564976419fc4fd78afc3e7b4f2" id="r_a41c1fb564976419fc4fd78afc3e7b4f2"><td class="memItemLeft"><a id="a41c1fb564976419fc4fd78afc3e7b4f2" name="a41c1fb564976419fc4fd78afc3e7b4f2"></a>
 bool&#160;</td><td class="memItemRight"><b>Steam.Init</b> ()</td></tr>
 <tr class="memitem:afc97614e647e6fa2f1d970f9605abbfd" id="r_afc97614e647e6fa2f1d970f9605abbfd"><td class="memItemLeft"><a id="afc97614e647e6fa2f1d970f9605abbfd" name="afc97614e647e6fa2f1d970f9605abbfd"></a>
@@ -1209,28 +1256,6 @@ void&#160;</td><td class="memItemRight"><b>Steam.SetOverlayNotificationInset</b>
 void&#160;</td><td class="memItemRight"><b>Steam.SetOverlayNotificationPosition</b> (int pos)</td></tr>
 <tr class="memitem:ac015fbda1e7d72232930398aa1885c73" id="r_ac015fbda1e7d72232930398aa1885c73"><td class="memItemLeft"><a id="ac015fbda1e7d72232930398aa1885c73" name="ac015fbda1e7d72232930398aa1885c73"></a>
 bool&#160;</td><td class="memItemRight"><b>Steam.SetRichPresence</b> (<a class="el" href="classcstr.html">cstr</a>@ key, <a class="el" href="classcstr.html">cstr</a>@ value)</td></tr>
-<tr class="memitem:af67c02ff989c9a682b09a65dae99798f" id="r_af67c02ff989c9a682b09a65dae99798f"><td class="memItemLeft"><a id="af67c02ff989c9a682b09a65dae99798f" name="af67c02ff989c9a682b09a65dae99798f"></a>
-void&#160;</td><td class="memItemRight"><b>Steam.PublishItem</b> (<a class="el" href="classcstr.html">cstr</a>@ name, <a class="el" href="classcstr.html">cstr</a>@ desc, <a class="el" href="classcstr.html">cstr</a>@ path, <a class="el" href="classcstr.html">cstr</a>@ imgPath)</td></tr>
-<tr class="memitem:a47fcab814b7ce65e2dee5cf0c5858747" id="r_a47fcab814b7ce65e2dee5cf0c5858747"><td class="memItemLeft"><a id="a47fcab814b7ce65e2dee5cf0c5858747" name="a47fcab814b7ce65e2dee5cf0c5858747"></a>
-void&#160;</td><td class="memItemRight"><b>Steam.UpdateItem</b> (<a class="el" href="classcstr.html">cstr</a>@ fileID, <a class="el" href="classcstr.html">cstr</a>@ name, <a class="el" href="classcstr.html">cstr</a>@ desc, <a class="el" href="classcstr.html">cstr</a>@ path, <a class="el" href="classcstr.html">cstr</a>@ imgPath, <a class="el" href="classcstr.html">cstr</a>@ changelog, bool updateTags)</td></tr>
-<tr class="memitem:aa8b4607e656dfe353afd013673ed4bf3" id="r_aa8b4607e656dfe353afd013673ed4bf3"><td class="memItemLeft"><a id="aa8b4607e656dfe353afd013673ed4bf3" name="aa8b4607e656dfe353afd013673ed4bf3"></a>
-int&#160;</td><td class="memItemRight"><b>Steam.QueryUpdateItemStatus</b> ()</td></tr>
-<tr class="memitem:ad6aaaddf340e7f026a6d519a62afe555" id="r_ad6aaaddf340e7f026a6d519a62afe555"><td class="memItemLeft"><a id="ad6aaaddf340e7f026a6d519a62afe555" name="ad6aaaddf340e7f026a6d519a62afe555"></a>
-void&#160;</td><td class="memItemRight"><b>Steam.ClearItemTags</b> ()</td></tr>
-<tr class="memitem:a9f1af597e2b5d1c1739ec65ab74254a3" id="r_a9f1af597e2b5d1c1739ec65ab74254a3"><td class="memItemLeft"><a id="a9f1af597e2b5d1c1739ec65ab74254a3" name="a9f1af597e2b5d1c1739ec65ab74254a3"></a>
-void&#160;</td><td class="memItemRight"><b>Steam.AddItemTag</b> (<a class="el" href="classcstr.html">cstr</a>@ tag)</td></tr>
-<tr class="memitem:aade286c5247e6b36c3aabbe482b4490d" id="r_aade286c5247e6b36c3aabbe482b4490d"><td class="memItemLeft"><a id="aade286c5247e6b36c3aabbe482b4490d" name="aade286c5247e6b36c3aabbe482b4490d"></a>
-void&#160;</td><td class="memItemRight"><b>Steam.RemoveItemTag</b> (<a class="el" href="classcstr.html">cstr</a>@ tag)</td></tr>
-<tr class="memitem:aa4328567ba0b8f7ce3d7a316dec5625c" id="r_aa4328567ba0b8f7ce3d7a316dec5625c"><td class="memItemLeft"><a id="aa4328567ba0b8f7ce3d7a316dec5625c" name="aa4328567ba0b8f7ce3d7a316dec5625c"></a>
-<a class="el" href="classcstr.html">cstr</a>&#160;</td><td class="memItemRight"><b>Steam.GetPublishedItemID</b> ()</td></tr>
-<tr class="memitem:aba1a13a17b91727b652d87701ea8f9c0" id="r_aba1a13a17b91727b652d87701ea8f9c0"><td class="memItemLeft"><a id="aba1a13a17b91727b652d87701ea8f9c0" name="aba1a13a17b91727b652d87701ea8f9c0"></a>
-void&#160;</td><td class="memItemRight"><b>Steam.LoadSubscribedItems</b> ()</td></tr>
-<tr class="memitem:a33106b8e996e05c05a416d6513cee0f9" id="r_a33106b8e996e05c05a416d6513cee0f9"><td class="memItemLeft"><a id="a33106b8e996e05c05a416d6513cee0f9" name="a33106b8e996e05c05a416d6513cee0f9"></a>
-int&#160;</td><td class="memItemRight"><b>Steam.GetSubscribedItemCount</b> ()</td></tr>
-<tr class="memitem:a5ae3f4f544501a6eeb02d15a96b9940f" id="r_a5ae3f4f544501a6eeb02d15a96b9940f"><td class="memItemLeft"><a id="a5ae3f4f544501a6eeb02d15a96b9940f" name="a5ae3f4f544501a6eeb02d15a96b9940f"></a>
-<a class="el" href="classcstr.html">cstr</a>&#160;</td><td class="memItemRight"><b>Steam.GetSubscribedItemID</b> (int id)</td></tr>
-<tr class="memitem:a6e4fe718284be02841456e46fa68ca82" id="r_a6e4fe718284be02841456e46fa68ca82"><td class="memItemLeft"><a id="a6e4fe718284be02841456e46fa68ca82" name="a6e4fe718284be02841456e46fa68ca82"></a>
-<a class="el" href="classcstr.html">cstr</a>&#160;</td><td class="memItemRight"><b>Steam.GetSubscribedItemPath</b> (int id)</td></tr>
 <tr class="memitem:a1db570a823fb22ef655faed398a8749a" id="r_a1db570a823fb22ef655faed398a8749a"><td class="memItemLeft"><a id="a1db570a823fb22ef655faed398a8749a" name="a1db570a823fb22ef655faed398a8749a"></a>
 int&#160;</td><td class="memItemRight"><b>Steam.StringToIDUpper</b> (<a class="el" href="classcstr.html">cstr</a>@ cid)</td></tr>
 <tr class="memitem:a817086e2c09c28f5970a8d08a85b55dd" id="r_a817086e2c09c28f5970a8d08a85b55dd"><td class="memItemLeft"><a id="a817086e2c09c28f5970a8d08a85b55dd" name="a817086e2c09c28f5970a8d08a85b55dd"></a>
@@ -1451,6 +1476,8 @@ bool&#160;</td><td class="memItemRight"><b>CB.Options.ConsoleAutoOpen</b></td></
 bool&#160;</td><td class="memItemRight"><b>CB.Options.SpeedRunMode</b></td></tr>
 <tr class="memitem:a42ab4c1938d43e54301e4c04641c4f49" id="r_a42ab4c1938d43e54301e4c04641c4f49"><td class="memItemLeft"><a id="a42ab4c1938d43e54301e4c04641c4f49" name="a42ab4c1938d43e54301e4c04641c4f49"></a>
 bool&#160;</td><td class="memItemRight"><b>CB.Options.NumericSeeds</b></td></tr>
+<tr class="memitem:a3aa98385cc4a6f879a0708471674ba05" id="r_a3aa98385cc4a6f879a0708471674ba05"><td class="memItemLeft"><a id="a3aa98385cc4a6f879a0708471674ba05" name="a3aa98385cc4a6f879a0708471674ba05"></a>
+bool&#160;</td><td class="memItemRight"><b>CB.Options.AutoPause</b></td></tr>
 <tr class="memitem:a9db46fab070d81d4a7dfa5d747cea44b" id="r_a9db46fab070d81d4a7dfa5d747cea44b"><td class="memItemLeft"><a id="a9db46fab070d81d4a7dfa5d747cea44b" name="a9db46fab070d81d4a7dfa5d747cea44b"></a>
 int&#160;</td><td class="memItemRight"><b>CB.Options.KeepDuplicateSaveCount</b></td></tr>
 <tr class="memitem:a817e772a266355802d1ab745a57b72a7" id="r_a817e772a266355802d1ab745a57b72a7"><td class="memItemLeft"><a id="a817e772a266355802d1ab745a57b72a7" name="a817e772a266355802d1ab745a57b72a7"></a>
@@ -1649,6 +1676,8 @@ float&#160;</td><td class="memItemRight"><b>CB.Player.Side</b></td></tr>
 bool&#160;</td><td class="memItemRight"><b>CB.Player.Crouch</b></td></tr>
 <tr class="memitem:a4d0478d0b8ede8b75f0374507051c98c" id="r_a4d0478d0b8ede8b75f0374507051c98c"><td class="memItemLeft"><a id="a4d0478d0b8ede8b75f0374507051c98c" name="a4d0478d0b8ede8b75f0374507051c98c"></a>
 float&#160;</td><td class="memItemRight"><b>CB.Player.CrouchState</b></td></tr>
+<tr class="memitem:ad14fbf4a6e591a32d8fbdd57dfa22a74" id="r_ad14fbf4a6e591a32d8fbdd57dfa22a74"><td class="memItemLeft"><a id="ad14fbf4a6e591a32d8fbdd57dfa22a74" name="ad14fbf4a6e591a32d8fbdd57dfa22a74"></a>
+bool&#160;</td><td class="memItemRight"><b>CB.Player.HasStepped</b></td></tr>
 <tr class="memitem:a0d0fe2f973ca20596b9efcb1bab8b8b6" id="r_a0d0fe2f973ca20596b9efcb1bab8b8b6"><td class="memItemLeft"><a id="a0d0fe2f973ca20596b9efcb1bab8b8b6" name="a0d0fe2f973ca20596b9efcb1bab8b8b6"></a>
 int&#160;</td><td class="memItemRight"><b>CB.Player.CurrentZone</b></td></tr>
 <tr class="memdesc:a0d0fe2f973ca20596b9efcb1bab8b8b6"><td class="mdescLeft">&#160;</td><td class="mdescRight">The zone the player character is currently occupying. <br /></td></tr>
@@ -1673,8 +1702,6 @@ float&#160;</td><td class="memItemRight"><b>CB.Player.CoffinDistance</b></td></t
 float&#160;</td><td class="memItemRight"><b>CB.Player.PlayerSoundVolume</b></td></tr>
 <tr class="memitem:aa9e2f5d319711908ee3f537c67dfdf85" id="r_aa9e2f5d319711908ee3f537c67dfdf85"><td class="memItemLeft"><a id="aa9e2f5d319711908ee3f537c67dfdf85" name="aa9e2f5d319711908ee3f537c67dfdf85"></a>
 <a class="el" href="classCB_1_1Inventory.html">CB::Inventory</a>&#160;</td><td class="memItemRight"><b>CB.Player.Inventory</b></td></tr>
-<tr class="memitem:a250e51b96531e807feea6d0188add526" id="r_a250e51b96531e807feea6d0188add526"><td class="memItemLeft"><a id="a250e51b96531e807feea6d0188add526" name="a250e51b96531e807feea6d0188add526"></a>
-int&#160;</td><td class="memItemRight"><b>CB.Player.ItemAmount</b></td></tr>
 <tr class="memitem:a70770fd6efaa6373d38b004a7472d5ff" id="r_a70770fd6efaa6373d38b004a7472d5ff"><td class="memItemLeft"><a id="a70770fd6efaa6373d38b004a7472d5ff" name="a70770fd6efaa6373d38b004a7472d5ff"></a>
 <a class="el" href="classCB_1_1Item.html">CB::Item</a>&#160;</td><td class="memItemRight"><b>CB.Player.SelectedItem</b></td></tr>
 <tr class="memitem:ad5ad3ac97c9e6187665997bb73eae6f5" id="r_ad5ad3ac97c9e6187665997bb73eae6f5"><td class="memItemLeft"><a id="ad5ad3ac97c9e6187665997bb73eae6f5" name="ad5ad3ac97c9e6187665997bb73eae6f5"></a>

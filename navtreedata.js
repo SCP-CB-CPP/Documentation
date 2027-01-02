@@ -109,7 +109,7 @@ var NAVTREE =
 var NAVTREEINDEX =
 [
 "annotated.html",
-"namespaceCB_1_1Inventory.html"
+"namespaceCB_1_1Event.html"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronization';
